@@ -7,10 +7,18 @@
 #if UNITY_EDITOR || UNITY_STANDALONE
 	#define EOS_UNITY
 #endif
+#if UNITY_EDITOR_LINUX || (UNITY_STANDALONE_LINUX && !UNITY_EDITOR)
+	#define EOS_UNITY_LINUX
+#endif
+#if EOS_PLATFORM_LINUX_ARM64 && EOS_UNITY && !EOS_UNITY_LINUX
+	// Precaution: if this symbol is saved in the Unity project's scripting define symbols, it also applies to editors on other platforms.
+	// Ignore it there so that only one platform's Library.cs is enabled. It is recommended to set this symbol from your build pipeline instead.
+	#undef EOS_PLATFORM_LINUX_ARM64
+#endif
 #if EOS_PLATFORM_LINUX_ARM64
 	// Note: Unity does not provide a built-in Linux ARM64 scripting symbol.
 	// If you are using Unity then you must configure your build pipeline to set this symbol.
-#elif UNITY_EDITOR_LINUX || (UNITY_STANDALONE_LINUX && !UNITY_EDITOR)
+#elif EOS_UNITY_LINUX
 	#define EOS_PLATFORM_LINUX_64
 #endif
 

@@ -2,6 +2,14 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.3.1] - 2026-12-01
+
+### Changed
+- Change: New EOS SDK version 1.20.1.2-CL61032899
+
+### Notice
+- Warning: Upcoming EOS Unity Plugin v7.0.0 will introduce a breaking change. The namespaces of the source code in the package will be renamed, which may result in a compilation error.
+
 ## [6.3.0] - 2026-11-17
 
 ### Added
