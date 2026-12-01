@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Change: New EOS SDK version 1.20.1.2-CL61032899
 
 ### Notice
-- The next release will include breaking changes, including a new package name (replacing `com.playeveryware.eos`). Details and upgrade instructions will be provided with that release.
+- The next major release will include breaking changes, including a new package name (replacing `com.playeveryware.eos`). Details and upgrade instructions will be provided with that release.
 
 ## [6.3.0] - 2026-11-17
 
