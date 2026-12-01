@@ -195,21 +195,11 @@ EOS_DECLARE_FUNC(EOS_EResult) EOS_AntiCheatClient_PollStatus(EOS_HAntiCheatClien
 EOS_DECLARE_FUNC(EOS_EResult) EOS_AntiCheatClient_GetSystemConfig(EOS_HAntiCheatClient Handle, const EOS_AntiCheatClient_GetSystemConfigOptions* Options, EOS_EAntiCheatCommonClientSystemConfig* OutSystemConfig);
 
 /**
- * Optional gameplay data collection functionality.
- * Logs a client gameplay event described by the provided options. The event is cached by the SDK and
- * forwarded to the anti-cheat client module asynchronously, so Options and the data it points to may be
- * released as soon as this call returns.
- * Mode: All
+ * This function is reserved for future use and must not be called.
  *
  * @param Options Structure containing input data.
  *
- * @return EOS_EResult containing the result of the operation.
- * Possible result codes:
- * - EOS_Success - If the event was accepted for processing
- * - EOS_InvalidParameters - If input data was invalid, including a non-zero Reserved3 length with a null Reserved4 data pointer
- * - EOS_UnexpectedError - If the SDK's internal event queue is full and the event could not be stored
- * - EOS_NotImplemented - If the platform does not use anti-cheat client modules, no module is loaded (failsafe NullClient mode, launched without bootstrapper, etc), or the loaded anti-cheat client module is too old to support this function.
- * - EOS_IncompatibleVersion - If the ApiVersion of Options is not supported by this version of the SDK
+ * @return EOS_NotImplemented - Always
  */
 EOS_DECLARE_FUNC(EOS_EResult) EOS_AntiCheatClient_Reserved02(EOS_HAntiCheatClient Handle, const EOS_AntiCheatClient_Reserved02Options* Options);
 
