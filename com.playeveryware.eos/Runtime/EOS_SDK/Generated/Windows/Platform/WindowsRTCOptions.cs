@@ -7,10 +7,18 @@
 #if UNITY_EDITOR || UNITY_STANDALONE || UNITY_WSA
 	#define EOS_UNITY
 #endif
+#if UNITY_EDITOR_WIN || ((UNITY_STANDALONE_WIN || UNITY_WSA) && !UNITY_EDITOR && !EOS_PLATFORM_WINGDK)
+	#define EOS_UNITY_WINDOWS
+#endif
+#if EOS_PLATFORM_WINDOWS_ARM64 && EOS_UNITY && !EOS_UNITY_WINDOWS
+	// Precaution: if this symbol is saved in the Unity project's scripting define symbols, it also applies to editors on other platforms.
+	// Ignore it there so that only one platform's Library.cs is enabled. It is recommended to set this symbol from your build pipeline instead.
+	#undef EOS_PLATFORM_WINDOWS_ARM64
+#endif
 #if EOS_PLATFORM_WINDOWS_ARM64
 	// Note: Unity does not provide a built-in Windows ARM64 scripting symbol.
 	// If you are NOT using the EOS Plugin for Unity then you must configure your build pipeline to set this symbol.
-#elif UNITY_EDITOR_WIN || ((UNITY_STANDALONE_WIN || UNITY_WSA) && !UNITY_EDITOR && !EOS_PLATFORM_WINGDK)
+#elif EOS_UNITY_WINDOWS
 	#define EOS_PLATFORM_WINDOWS_64
 #endif
 
