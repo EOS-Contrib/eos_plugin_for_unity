@@ -399,7 +399,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 8966261389308912877}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIMemberEntry,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMemberEntry,
           com.playeveryware.eos.samples
         m_MethodName: MemberEntryEnablePressToTalkToggleOnClick
         m_Mode: 1
@@ -536,7 +536,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 8966261389308912877}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIMemberEntry,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMemberEntry,
           Assembly-CSharp
         m_MethodName: MemberEntryMuteButtonOnClick
         m_Mode: 1
@@ -1449,7 +1449,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 8966261389308912877}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIMemberEntry,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMemberEntry,
           com.playeveryware.eos.samples
         m_MethodName: ChangePTTKeyButtonOnClick
         m_Mode: 1

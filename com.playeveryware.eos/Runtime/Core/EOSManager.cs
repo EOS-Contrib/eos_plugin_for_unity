@@ -55,7 +55,7 @@
 #define USE_EOS_DYNAMIC_BINDINGS
 #endif
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     //using Extensions;
     using Common;
@@ -74,7 +74,7 @@ namespace PlayEveryWare.EpicOnlineServices
     using Epic.OnlineServices.UI;
 
     using Epic.OnlineServices.Presence;
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
 
     using Extensions;
     using System.Diagnostics;

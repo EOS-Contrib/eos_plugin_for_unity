@@ -23,7 +23,7 @@
 using System.Runtime.CompilerServices;
 
 [assembly:InternalsVisibleTo("com.playeveryware.eos.tests.playmode")]
-namespace PlayEveryWare.EpicOnlineServices.Utility
+namespace Epic.OnlineServices.UnityPlugin.Utility
 {
     using System;
     using System.Collections.Generic;

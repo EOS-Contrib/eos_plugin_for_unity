@@ -20,7 +20,7 @@
 * SOFTWARE.
 */
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using UnityEngine;
     using UnityEngine.UI;

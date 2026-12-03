@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Utility
+namespace Epic.OnlineServices.UnityPlugin.Utility
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Platform;

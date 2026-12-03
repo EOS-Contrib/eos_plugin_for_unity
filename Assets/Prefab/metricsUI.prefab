@@ -1190,7 +1190,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 4648317576911501075}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIMetricsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMetricsMenu,
           Assembly-CSharp
         m_MethodName: BeginSessionOnClick
         m_Mode: 1
@@ -1748,7 +1748,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 4648317576911501075}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIMetricsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMetricsMenu,
           Assembly-CSharp
         m_MethodName: EndSessionOnClick
         m_Mode: 1

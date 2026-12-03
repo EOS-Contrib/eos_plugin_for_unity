@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Build
+namespace Epic.OnlineServices.UnityPlugin.Editor.Build
 {
 #if !EOS_DISABLE
     using Epic.OnlineServices.Platform;

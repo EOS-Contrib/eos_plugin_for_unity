@@ -23,7 +23,7 @@
 using System.Runtime.CompilerServices;
 
 [assembly: InternalsVisibleTo("com.playeveryware.eos-Editor")]
-namespace PlayEveryWare.EpicOnlineServices.Utility
+namespace Epic.OnlineServices.UnityPlugin.Utility
 {
     using Common.Extensions;
     using System;

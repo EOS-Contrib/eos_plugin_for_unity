@@ -20,7 +20,7 @@
 * SOFTWARE.
 */
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Auth;
@@ -43,8 +43,8 @@ namespace PlayEveryWare.EpicOnlineServices.Samples
 using UnityEngine.InputSystem;
 #endif
 
-    using PlayEveryWare.EpicOnlineServices;
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin;
+    using Epic.OnlineServices.UnityPlugin.Utility;
 
     public class UILoginMenu : MonoBehaviour
     {

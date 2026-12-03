@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Services.Sessions
+namespace Epic.OnlineServices.UnityPlugin.Tests.Services.Sessions
 {
     using Tests;
     using Epic.OnlineServices;

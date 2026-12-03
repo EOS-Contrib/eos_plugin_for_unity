@@ -20,10 +20,10 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
-    using PlayEveryWare.EpicOnlineServices.Editor.Utility;
-    using PlayEveryWare.EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin.Editor.Utility;
+    using Epic.OnlineServices.UnityPlugin;
     using System;
     using UnityEditor;
     using UnityEngine;

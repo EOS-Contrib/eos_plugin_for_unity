@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Extensions
+namespace Epic.OnlineServices.UnityPlugin.Tests.Extensions
 {
     using Epic.OnlineServices.IntegratedPlatform;
     using EpicOnlineServices.Extensions;

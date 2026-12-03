@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
     using System;
     using System.IO;
@@ -106,7 +106,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
             }
         }
 
-        private IConfigEditor SetupConfigEditor<T>() where T : PlayEveryWare.EpicOnlineServices.Config
+        private IConfigEditor SetupConfigEditor<T>() where T : Epic.OnlineServices.UnityPlugin.Config
         {
             ConfigEditor<T> newEditor = new (Repaint);
             newEditor.Expanded += (sender, args) =>

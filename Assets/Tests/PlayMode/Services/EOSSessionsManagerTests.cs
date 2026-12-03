@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Services.Sessions
+namespace Epic.OnlineServices.UnityPlugin.Tests.Services.Sessions
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Sessions;
@@ -158,7 +158,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests.Services.Sessions
             ManagerInstance.GetCurrentSearch().RunOnSearchResultReceived += (Samples.SessionSearch search) => { waiting = false; };
             yield return new WaitUntilDone(10f, () => !waiting);
 
-            PlayEveryWare.EpicOnlineServices.Samples.SessionSearch search = ManagerInstance.GetCurrentSearch();
+            Epic.OnlineServices.UnityPlugin.Samples.SessionSearch search = ManagerInstance.GetCurrentSearch();
 
             Assert.NotNull(search, $"Current search is null.");
 
@@ -203,7 +203,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests.Services.Sessions
             ManagerInstance.GetCurrentSearch().RunOnSearchResultReceived += (Samples.SessionSearch search) => { waiting = false; };
             yield return new WaitUntilDone(10f, () => { return !waiting; });
 
-            PlayEveryWare.EpicOnlineServices.Samples.SessionSearch search = ManagerInstance.GetCurrentSearch();
+            Epic.OnlineServices.UnityPlugin.Samples.SessionSearch search = ManagerInstance.GetCurrentSearch();
 
             Assert.NotNull(search, $"Current search is null.");
 
@@ -303,7 +303,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests.Services.Sessions
                 ManagerInstance.GetCurrentSearch().RunOnSearchResultReceived += (Samples.SessionSearch search) => { waiting = false; };
                 yield return new WaitUntilDone(10f, () => !waiting);
 
-                PlayEveryWare.EpicOnlineServices.Samples.SessionSearch search = ManagerInstance.GetCurrentSearch();
+                Epic.OnlineServices.UnityPlugin.Samples.SessionSearch search = ManagerInstance.GetCurrentSearch();
 
                 Assert.NotNull(search, $"Current search is null.");
 

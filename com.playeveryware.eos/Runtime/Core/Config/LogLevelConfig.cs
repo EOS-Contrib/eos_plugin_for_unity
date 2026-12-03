@@ -25,7 +25,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     public class LogCategoryLevelPair
     {

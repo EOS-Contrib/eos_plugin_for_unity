@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests
+namespace Epic.OnlineServices.UnityPlugin.Tests
 {
     using System;
     using System.Collections;

@@ -6094,7 +6094,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1793095484641389004}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIPlayerDataStorageMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIPlayerDataStorageMenu,
           Assembly-CSharp
         m_MethodName: AddItemOnClick
         m_Mode: 1

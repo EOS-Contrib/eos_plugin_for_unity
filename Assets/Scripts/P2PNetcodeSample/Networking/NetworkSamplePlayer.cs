@@ -21,7 +21,7 @@
 */
 
 
-namespace PlayEveryWare.EpicOnlineServices.Samples.Network
+namespace Epic.OnlineServices.UnityPlugin.Samples.Network
 {
     using UnityEngine;
     using UnityEngine.UI;

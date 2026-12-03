@@ -403,7 +403,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 173140951}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Tests.AuthenticationExpirationTestManager,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Tests.AuthenticationExpirationTestManager,
           com.playeveryware.eos.samples
         m_MethodName: StartConnectTest
         m_Mode: 1

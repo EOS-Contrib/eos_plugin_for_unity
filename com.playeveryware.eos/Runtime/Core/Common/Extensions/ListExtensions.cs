@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.Common.Extensions
+namespace Epic.OnlineServices.UnityPlugin.Common.Extensions
 {
     using System;
     using System.Collections.Generic;

@@ -40,7 +40,7 @@ using Epic.OnlineServices.Platform;
 using Epic.OnlineServices;
 #endif
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     public partial class EOSManager
     {

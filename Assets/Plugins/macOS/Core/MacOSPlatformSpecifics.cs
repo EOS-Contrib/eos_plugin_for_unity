@@ -28,7 +28,7 @@ using UnityEngine.Scripting;
 // If standalone osx and not editor, or the osx editor.
 #if (UNITY_STANDALONE_OSX && !UNITY_EDITOR) || UNITY_EDITOR_OSX
 
-namespace PlayEveryWare.EpicOnlineServices 
+namespace Epic.OnlineServices.UnityPlugin 
 {
     using Epic.OnlineServices.Platform;
 

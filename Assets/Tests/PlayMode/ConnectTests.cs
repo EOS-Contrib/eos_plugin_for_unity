@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Connect
+namespace Epic.OnlineServices.UnityPlugin.Tests.Connect
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Achievements;

@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Services.Lobby
+namespace Epic.OnlineServices.UnityPlugin.Tests.Services.Lobby
 {
     using Tests;
     using Epic.OnlineServices;

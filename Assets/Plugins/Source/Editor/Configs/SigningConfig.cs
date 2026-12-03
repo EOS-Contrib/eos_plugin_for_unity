@@ -24,7 +24,7 @@
 
 using System.Collections.Generic;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Config
+namespace Epic.OnlineServices.UnityPlugin.Editor.Config
 {
     using System;
 

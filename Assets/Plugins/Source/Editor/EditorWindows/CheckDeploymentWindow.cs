@@ -26,7 +26,7 @@ using System.Text;
 using UnityEditor;
 using UnityEngine;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
     using EpicOnlineServices.Utility;
 

@@ -712,7 +712,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1158252006}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UILoginMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILoginMenu,
           com.playeveryware.eos.samples
         m_MethodName: OnRemovePersistentTokenButtonClick
         m_Mode: 1
@@ -1517,7 +1517,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1158252006}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UILoginMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILoginMenu,
           com.playeveryware.eos.samples
         m_MethodName: OnConnectDropdownChange
         m_Mode: 1
@@ -2313,7 +2313,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1158252006}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UILoginMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILoginMenu,
           com.playeveryware.eos.samples
         m_MethodName: OnLoginTypeChanged
         m_Mode: 0

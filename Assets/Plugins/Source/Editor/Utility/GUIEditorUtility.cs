@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Utility
+namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
 {
     using Common;
 
@@ -31,7 +31,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor.Utility
 #endif
 
     using EpicOnlineServices.Utility;
-    using PlayEveryWare.EpicOnlineServices.Editor.Windows;
+    using Epic.OnlineServices.UnityPlugin.Editor.Windows;
     using System;
     using System.Collections.Generic;
     using System.Globalization;

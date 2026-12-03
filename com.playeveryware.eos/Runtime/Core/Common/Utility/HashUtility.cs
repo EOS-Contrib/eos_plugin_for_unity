@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Utility
+namespace Epic.OnlineServices.UnityPlugin.Utility
 {
     using System;
 

@@ -8,7 +8,7 @@ using AppleAuth.Interfaces;
 using AppleAuth.Native;
 #endif
 
-namespace PlayEveryWare.EpicOnlineServices.Samples.Apple
+namespace Epic.OnlineServices.UnityPlugin.Samples.Apple
 {
     public class EOSSignInWithAppleManager
     {

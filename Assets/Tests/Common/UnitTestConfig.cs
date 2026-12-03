@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Tests
+namespace Epic.OnlineServices.UnityPlugin.Tests
 {
     using Utility;
     using System;

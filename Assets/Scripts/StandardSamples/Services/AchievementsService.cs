@@ -22,7 +22,7 @@
 
 //#define ENABLE_DEBUG_ACHIEVEMENTS_SERVICE
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using System;
     using System.Diagnostics;

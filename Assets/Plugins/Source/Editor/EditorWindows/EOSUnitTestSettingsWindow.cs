@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Editor
+namespace Epic.OnlineServices.UnityPlugin.Tests.Editor
 {
     using EpicOnlineServices.Editor;
     using EpicOnlineServices.Editor.Windows;

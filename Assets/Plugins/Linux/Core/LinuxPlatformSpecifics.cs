@@ -23,7 +23,7 @@
 #if !EOS_DISABLE
 
 //#define ENABLE_CONFIGURE_STEAM_FROM_MANAGED
-using PlayEveryWare.EpicOnlineServices.Utility;
+using Epic.OnlineServices.UnityPlugin.Utility;
 using UnityEngine;
 using UnityEngine.Scripting;
 using System.Runtime.InteropServices;
@@ -31,7 +31,7 @@ using System.Runtime.InteropServices;
 // If standalone linux and not editor, or the linux editor
 #if (UNITY_STANDALONE_LINUX && !UNITY_EDITOR) || UNITY_EDITOR_LINUX
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     public class EOSCreateOptions
     {

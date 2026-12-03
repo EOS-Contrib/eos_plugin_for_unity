@@ -20,12 +20,12 @@
 * SOFTWARE.
 */
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using UnityEngine;
     using UnityEngine.UI;
     using UnityEngine.EventSystems;
-    using static PlayEveryWare.EpicOnlineServices.Samples.SelectableStateHandler;
+    using static Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler;
 
     public class UIConsoleInputField : MonoBehaviour
     {

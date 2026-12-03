@@ -191,7 +191,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1081458857584708936}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.Network.UIP2PTransportMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
           Assembly-CSharp
         m_MethodName: DisconnectOnClick
         m_Mode: 1
@@ -427,7 +427,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1081458857584708936}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.Network.UIP2PTransportMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
           com.playeveryware.eos.samples
         m_MethodName: ReleaseControlOnClick
         m_Mode: 1
@@ -699,7 +699,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1081458857584708936}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.Network.UIP2PTransportMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
           Assembly-CSharp
         m_MethodName: StartHostOnClick
         m_Mode: 1
@@ -1132,7 +1132,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1081458857584708936}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.Network.UIP2PTransportMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
           com.playeveryware.eos.samples
         m_MethodName: TakeControlOnClick
         m_Mode: 1
@@ -1259,7 +1259,7 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 1081458857584708936}
-          m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.Network.UIP2PTransportMenu,
+          m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
             com.playeveryware.eos.samples
           m_MethodName: OnPointerClick
           m_Mode: 0

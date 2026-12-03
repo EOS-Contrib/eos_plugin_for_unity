@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.Common.Utility
+namespace Epic.OnlineServices.UnityPlugin.Common.Utility
 {
 #if UNITY_EDITOR
     using System.Collections.Generic;

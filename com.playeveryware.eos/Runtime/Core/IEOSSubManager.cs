@@ -20,7 +20,7 @@
 * SOFTWARE.
 */
 
-﻿namespace PlayEveryWare.EpicOnlineServices
+﻿namespace Epic.OnlineServices.UnityPlugin
 {
     /// <summary>
     /// Interface for <c>Manager</c> classes.

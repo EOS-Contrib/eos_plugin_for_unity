@@ -25,14 +25,14 @@
 #if COM_UNITY_MODULE_NETCODE
 
 //namespace Netcode.Transports.EOSP2P
-namespace PlayEveryWare.EpicOnlineServices.Samples.Network
+namespace Epic.OnlineServices.UnityPlugin.Samples.Network
 {
     using System;
     using UnityEngine;
     using Unity.Netcode;
     using Epic.OnlineServices;
     using System.Collections.Generic;
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
 
     public class EOSTransport : NetworkTransport
     {

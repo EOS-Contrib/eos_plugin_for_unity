@@ -23,7 +23,7 @@
 // Comment or uncomment the following definition to turn on or off debug statements
 // #define ENABLE_FILEINFO_EXTENSIONS_DEBUG
 
-namespace PlayEveryWare.Common.Extensions
+namespace Epic.OnlineServices.UnityPlugin.Common.Extensions
 {
     using System;
     using System.Diagnostics;
@@ -32,7 +32,7 @@ namespace PlayEveryWare.Common.Extensions
     using System.Text;
 
 #if EXTERNAL_TO_UNITY
-    using Debug = PlayEveryWare.EpicOnlineServices.Debug;
+    using Debug = Epic.OnlineServices.UnityPlugin.Debug;
 #else
     using Debug = UnityEngine.Debug;
 #endif

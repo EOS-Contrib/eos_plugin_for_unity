@@ -25,7 +25,7 @@
 using UnityEngine.Scripting;
 [assembly: AlwaysLinkAssembly]
 #endif
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     using System;
     using System.Collections.Generic;

@@ -21,7 +21,7 @@
  */
 
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     using System.Collections;
     

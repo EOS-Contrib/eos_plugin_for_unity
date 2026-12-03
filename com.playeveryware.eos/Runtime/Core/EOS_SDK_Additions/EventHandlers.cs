@@ -23,7 +23,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Events
+namespace Epic.OnlineServices.UnityPlugin.Events
 {
     using Epic.OnlineServices;
 

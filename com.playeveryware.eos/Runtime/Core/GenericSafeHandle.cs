@@ -23,7 +23,7 @@
 using System.Runtime.ConstrainedExecution;
 using System;
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     //-------------------------------------------------------------------------
     /// <summary>

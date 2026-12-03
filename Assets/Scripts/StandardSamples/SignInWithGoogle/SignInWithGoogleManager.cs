@@ -22,7 +22,7 @@
 
 using UnityEngine;
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     public class SignInWithGoogleManager : MonoBehaviour
     {

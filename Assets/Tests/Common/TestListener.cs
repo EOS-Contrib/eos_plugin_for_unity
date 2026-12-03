@@ -21,7 +21,7 @@
  */
 
 using NUnit.Framework.Interfaces;
-using PlayEveryWare.EpicOnlineServices.Tests;
+using Epic.OnlineServices.UnityPlugin.Tests;
 using UnityEngine.TestRunner;
 
 [assembly: TestRunCallback(typeof(TestListener))]

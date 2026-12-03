@@ -22,14 +22,14 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     using System.Collections.Generic;
     using System;
 
 #if UNITY_EDITOR
     using UnityEditor;
-    using PlayEveryWare.Common.Utility;
+    using Epic.OnlineServices.UnityPlugin.Common.Utility;
 #endif
 
 #if !EXTERNAL_TO_UNITY

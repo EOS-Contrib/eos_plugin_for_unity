@@ -24,7 +24,7 @@ using System.IO;
 using UnityEngine;
 using UnityEditor;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Utility
+namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
 {
     public static class CreateXMLLinkUtility
     {
