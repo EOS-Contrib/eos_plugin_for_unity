@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Config
+namespace Epic.OnlineServices.UnityPlugin.Tests.Config
 {
     using Epic.OnlineServices.UI;
     using NUnit.Framework;

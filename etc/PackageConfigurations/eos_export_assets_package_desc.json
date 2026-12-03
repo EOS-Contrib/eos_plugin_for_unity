@@ -10,8 +10,8 @@
 
         {"src":"ProjectSettings/*", "dest" : "ProjectSettings/"},
 
-        {"src":"Assets/Plugins/com.pew.eos.asmdef", "dest": "Assets/Plugins/"},
-        {"src":"Assets/Plugins/com.pew.eos.asmdef.meta", "dest": "Assets/Plugins/"},
+        {"src":"Assets/Plugins/com.epicgames.eos.unityplugin.asmdef", "dest": "Assets/Plugins/"},
+        {"src":"Assets/Plugins/com.epicgames.eos.unityplugin.asmdef.meta", "dest": "Assets/Plugins/"},
 
         {"src":"Assets/*.cs", "dest": "Assets/"},
         {"src":"Assets/*.cs.meta", "dest": "Assets/"},
@@ -45,8 +45,8 @@
         {"src":"Assets/Plugins/Windows/*.cs", "dest": "Assets/Plugins/Windows/"},
         {"src":"Assets/Plugins/Windows/*.cs.meta", "dest": "Assets/Plugins/Windows/"},
 
-        {"src":"Assets/Plugins/Source/Editor/com.pew.eos-Editor.asmdef", "dest": "Assets/Plugins/Source/Editor/"},
-        {"src":"Assets/Plugins/Source/Editor/com.pew.eos-Editor.asmdef.meta", "dest": "Assets/Plugins/Source/Editor/"},
+        {"src":"Assets/Plugins/Source/Editor/com.epicgames.eos.unityplugin-Editor.asmdef", "dest": "Assets/Plugins/Source/Editor/"},
+        {"src":"Assets/Plugins/Source/Editor/com.epicgames.eos.unityplugin-Editor.asmdef.meta", "dest": "Assets/Plugins/Source/Editor/"},
         {"src":"Assets/Plugins/Source/Editor/*.cs", "dest": "Assets/Plugins/Source/Editor/"},
         {"src":"Assets/Plugins/Source/Editor/*.cs.meta", "dest": "Assets/Plugins/Source/Editor/"},
 

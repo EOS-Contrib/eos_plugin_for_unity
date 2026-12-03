@@ -21,7 +21,7 @@
  */
 
 
-namespace PlayEveryWare.EpicOnlineServices.Tests
+namespace Epic.OnlineServices.UnityPlugin.Tests
 {
     using System.Collections.Generic;
     using System.IO;

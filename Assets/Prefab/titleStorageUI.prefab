@@ -3958,7 +3958,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 92279656380487523}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UITitleStorageMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UITitleStorageMenu,
           Assembly-CSharp
         m_MethodName: AddPlatformTagOnClick
         m_Mode: 1

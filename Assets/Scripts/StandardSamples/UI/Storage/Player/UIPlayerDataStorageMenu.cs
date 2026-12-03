@@ -20,13 +20,13 @@
 * SOFTWARE.
 */
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using System;
     using System.Collections.Generic;
     using UnityEngine;
     using UnityEngine.UI;
-    using static PlayEveryWare.EpicOnlineServices.Samples.SelectableStateHandler;
+    using static Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler;
     using JsonUtility = Utility.JsonUtility;
 
     [Serializable]

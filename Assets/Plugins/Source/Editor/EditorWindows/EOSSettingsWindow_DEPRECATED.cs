@@ -28,12 +28,12 @@
 //#define SHOW_DEPRECATED_SETTINGS_WINDOW
 /*
  
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
 #if !EOS_DISABLE
     using Epic.OnlineServices.UI;
 #endif
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System;
     using System.Collections.Generic;
     using System.IO;
@@ -44,7 +44,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
     using UnityEngine;
     using Utility;
 
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     using Random = System.Random;
 
@@ -96,7 +96,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
         public static SettingsProvider CreateProjectSettingsProvider()
         {
             var settingsWindow = CreateInstance<EOSSettingsWindow_DEPRECATED>();
-            string[] keywords = {"Epic", "EOS", "Online", "Services", "PlayEveryWare"};
+            string[] keywords = {"Epic", "EOS", "Online", "Services"};
             // mark the editor window as being embedded, so it skips auto formatting stuff.
             settingsWindow.SetIsEmbedded(true);
             var provider = new SettingsProvider($"Preferences/{settingsWindow.WindowTitle}", SettingsScope.Project)

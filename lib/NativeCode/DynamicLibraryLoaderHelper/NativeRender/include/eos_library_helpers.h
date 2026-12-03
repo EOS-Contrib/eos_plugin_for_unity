@@ -33,7 +33,7 @@
 enum class EOS_ELogLevel;
 enum class EOS_ELogCategory;
 
-namespace pew::eos::eos_library_helpers
+namespace eos::unityplugin::eos_library_helpers
 {
     typedef EOS_EResult(EOS_CALL* EOS_Initialize_t)(const EOS_InitializeOptions* Options);
     typedef EOS_EResult(EOS_CALL* EOS_Shutdown_t)();

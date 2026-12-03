@@ -30,7 +30,7 @@
 
 #include "Serializable.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     /**
      * \brief Used to describe the production environments to use for the EOS

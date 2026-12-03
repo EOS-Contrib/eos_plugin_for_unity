@@ -30,7 +30,7 @@
 #include "json.h"
 #include "string_helpers.h"
 
-namespace pew::eos::json_helpers
+namespace eos::unityplugin::json_helpers
 {
     /**
      * \brief

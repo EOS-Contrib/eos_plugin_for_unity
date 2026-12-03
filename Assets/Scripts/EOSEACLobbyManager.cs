@@ -20,7 +20,7 @@
 * SOFTWARE.
 */
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using System;
     using System.Collections.Generic;
@@ -32,7 +32,7 @@ namespace PlayEveryWare.EpicOnlineServices.Samples
     using Epic.OnlineServices.Logging;
     using Epic.OnlineServices.AntiCheatClient;
     using Epic.OnlineServices.AntiCheatCommon;
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
 
     /// <summary>
     /// Class <c>EOSEACLobbyManager</c> manages testing functionality for the <c>EOSAntiCheatClientManager</c> using <c>EOSLobbyManager</c> to manage peer communication.

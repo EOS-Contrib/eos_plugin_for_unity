@@ -28,7 +28,7 @@ using System.Runtime.InteropServices;
 // If iOS and not editor.
 #if UNITY_IOS && !UNITY_EDITOR
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     using Epic.OnlineServices.Platform;
 

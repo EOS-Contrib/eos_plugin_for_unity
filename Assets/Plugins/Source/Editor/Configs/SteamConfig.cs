@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     using System;
     using System.Collections.Generic;

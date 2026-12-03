@@ -1,4 +1,4 @@
-PlayEveryWare Lobbies Epic Online Services Demo
+Lobbies Epic Online Services Demo
 
 This demo is intended to show the Lobby function of the EOS Plugin for Unity through a faux game lobby application.
 A sample of the Lobby interface can be found in the EOSLobbyManager script.

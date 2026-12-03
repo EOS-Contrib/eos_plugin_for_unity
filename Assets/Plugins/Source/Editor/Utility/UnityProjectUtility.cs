@@ -25,7 +25,7 @@
 
 #if PROJECT_UTILITY_ENABLED
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Utility
+namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
 {
     using System.IO;
     using UnityEngine;

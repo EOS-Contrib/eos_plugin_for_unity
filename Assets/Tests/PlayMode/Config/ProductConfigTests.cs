@@ -20,10 +20,10 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Config
+namespace Epic.OnlineServices.UnityPlugin.Tests.Config
 {
     using NUnit.Framework;
-    using PlayEveryWare.Common;
+    using Epic.OnlineServices.UnityPlugin.Common;
     using System;
     using System.Collections.Generic;
     using System.IO;

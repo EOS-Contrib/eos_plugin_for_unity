@@ -23,7 +23,7 @@
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Utility
+namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
 {
     using System.Linq;
 

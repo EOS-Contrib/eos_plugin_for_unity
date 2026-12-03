@@ -21,7 +21,7 @@
  */
 
 
-namespace PlayEveryWare.EpicOnlineServices.Tests
+namespace Epic.OnlineServices.UnityPlugin.Tests
 {
     /// <summary>
     /// Common test parameters shared between the test scene and unit/integration tests.

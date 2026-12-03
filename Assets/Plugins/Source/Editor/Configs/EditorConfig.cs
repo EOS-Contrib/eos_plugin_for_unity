@@ -22,10 +22,10 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Config
+namespace Epic.OnlineServices.UnityPlugin.Editor.Config
 {
-    using EpicOnlineServices.Utility;
-    using Config = EpicOnlineServices.Config;
+    using Epic.OnlineServices.UnityPlugin.Utility;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     /// <summary>
     /// Used for configurations that are editor-only. Configurations are

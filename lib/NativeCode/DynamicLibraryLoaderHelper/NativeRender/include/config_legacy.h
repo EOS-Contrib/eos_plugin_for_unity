@@ -43,7 +43,7 @@ struct json_value_s;
 #define CONFIG_API __declspec(dllimport)
 #endif
 
-namespace pew::eos::config_legacy
+namespace eos::unityplugin::config_legacy
 {
     /**
      * \brief Maps string values to values within the

@@ -1,4 +1,4 @@
-PlayEveryWare Player Reports & Sanctions Epic Online Services Demo
+Player Reports & Sanctions Epic Online Services Demo
 
 This demo is intended to show the Player Reports & Sanctions function of the EOS Plugin for Unity through a friends list report application.
 A sample of the Player Reports and Sanctions interfaces can be found in the EOSReportsManager script.

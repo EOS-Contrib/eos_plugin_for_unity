@@ -27,7 +27,7 @@
 #include "config_legacy.h"
 #include "include/Config/Config.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     struct SteamConfig final : Config
     {

@@ -1,4 +1,4 @@
-PlayEveryWare Store Epic Online Services Demo
+Store Epic Online Services Demo
 
 This demo is intended to show the Store function of the EOS Plugin for unity through a Store application,
 a sample of the Store interface can be found in the EOS_StoreManager script.

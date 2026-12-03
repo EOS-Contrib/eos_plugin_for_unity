@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests
+namespace Epic.OnlineServices.UnityPlugin.Tests
 {
     using System;
     using System.Collections;
@@ -117,7 +117,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests
 
             _initialized = true;
 
-            UnitTestConfig config = EpicOnlineServices.Config.Get<UnitTestConfig>();
+            UnitTestConfig config = Epic.OnlineServices.UnityPlugin.Config.Get<UnitTestConfig>();
 
             // Using DevAuth for local testing.
             // Need to make this use Password on a build machine to make it

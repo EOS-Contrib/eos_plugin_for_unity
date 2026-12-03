@@ -22,7 +22,7 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Build
+namespace Epic.OnlineServices.UnityPlugin.Editor.Build
 {
     using Common;
     using Config;
@@ -35,7 +35,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor.Build
     using Debug = UnityEngine.Debug;
     using UnityEditor;
     using System;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     public abstract class PlatformSpecificBuilder : IPlatformSpecificBuilder,
         IPreprocessBuildWithReport

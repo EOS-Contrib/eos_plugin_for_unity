@@ -26,12 +26,12 @@
 
 #if !EOS_DISABLE
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
 #if !EOS_DISABLE
     using Epic.OnlineServices.UI;
 #endif
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System;
 	using System.Collections.Generic;
     using System.Linq;

@@ -22,7 +22,7 @@
 
 //#define SAMPLE_MENU_DEBUG
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using Epic.OnlineServices;
     using System.Diagnostics;

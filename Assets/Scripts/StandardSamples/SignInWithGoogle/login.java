@@ -20,7 +20,7 @@
 * SOFTWARE.
 */
 
-package com.playeveryware.googlelogin;
+package com.epicgames.eos.unityplugin.googlelogin;
 
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption;
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential;

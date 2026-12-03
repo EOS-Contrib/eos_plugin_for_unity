@@ -1,4 +1,4 @@
-PlayEveryWare Peer 2 Peer Epic Online Services Demo
+Peer 2 Peer Epic Online Services Demo
 
 This demo is intended to show the Peer-to-Peer functions of the EOS Plugin for unity through a peer-to-peer chat application.
 A sample of the P2P interface can be found in the EOS_P2PManager script.

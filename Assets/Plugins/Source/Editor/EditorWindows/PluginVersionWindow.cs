@@ -25,10 +25,10 @@ using System.IO;
 using UnityEditor;
 using UnityEngine;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
-    using EpicOnlineServices.Utility;
-    using JsonUtility = PlayEveryWare.EpicOnlineServices.Utility.JsonUtility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
+    using JsonUtility = Epic.OnlineServices.UnityPlugin.Utility.JsonUtility;
 
     /// <summary>
     /// Unity Editor tool to display plug-in version information.
@@ -72,7 +72,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
 
         private static string GetPackageName()
         {
-            return "com.playeveryware.eos";
+            return "com.epicgames.eos.unityplugin";
         }
 
         private void ConfigureEOSPluginVersionFieldFromPath(string pathToJSONPackage)

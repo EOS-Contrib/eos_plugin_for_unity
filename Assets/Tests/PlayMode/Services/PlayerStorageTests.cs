@@ -20,12 +20,12 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Services.PlayerStorage
+namespace Epic.OnlineServices.UnityPlugin.Tests.Services.PlayerStorage
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.PlayerDataStorage;
     using NUnit.Framework;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using System;
     using System.Collections;
     using System.Collections.Generic;

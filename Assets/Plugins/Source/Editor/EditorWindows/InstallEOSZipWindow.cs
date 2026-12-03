@@ -29,10 +29,10 @@ using System.IO;
 using System.IO.Compression;
 using System;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
     using Build;
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System.Threading.Tasks;
     using Utility;
 

@@ -22,7 +22,7 @@
 
 using UnityEngine;
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     public class SignInWithGoogleManager : MonoBehaviour
     {
@@ -38,7 +38,7 @@ namespace PlayEveryWare.EpicOnlineServices.Samples
                 return;
             }
 
-            using AndroidJavaClass loginClass = new AndroidJavaClass("com.playeveryware.googlelogin.login");
+            using AndroidJavaClass loginClass = new AndroidJavaClass("com.epicgames.eos.unityplugin.googlelogin.login");
             if (loginClass == null)
             {
                 Debug.LogError("Java Login Class is null!");
@@ -76,7 +76,7 @@ namespace PlayEveryWare.EpicOnlineServices.Samples
 
             /// <summary>
             /// Succeeding Callback of GetCredentialAsync  
-            /// GetCredentialAsync is called in com.playeveryware.googlelogin.login.SignInWithGoogle)
+            /// GetCredentialAsync is called in com.epicgames.eos.unityplugin.googlelogin.login.SignInWithGoogle)
             /// </summary>
             /// <param name="credentialResponseResult"></param>
             public void onResult(AndroidJavaObject credentialResponseResult)
@@ -90,7 +90,7 @@ namespace PlayEveryWare.EpicOnlineServices.Samples
 
             /// <summary>
             /// Failing Callback of GetCredentialAsync  
-            /// GetCredentialAsync is called in com.playeveryware.googlelogin.login.SignInWithGoogle)
+            /// GetCredentialAsync is called in com.epicgames.eos.unityplugin.googlelogin.login.SignInWithGoogle)
             /// </summary>
             /// <param name="credentialException"></param>
             public void onError(AndroidJavaObject credentialException)

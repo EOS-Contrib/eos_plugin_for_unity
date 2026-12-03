@@ -20,15 +20,15 @@
 * SOFTWARE.
 */
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     using UnityEngine;
     using UnityEngine.UI;
     using System.Collections.Generic;
     using Epic.OnlineServices;
-    using EpicOnlineServices;
-    using Config = PlayEveryWare.EpicOnlineServices.Config;
-    using static PlayEveryWare.EpicOnlineServices.Samples.SelectableStateHandler;
+    using Epic.OnlineServices.UnityPlugin;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
+    using static Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler;
 
     /// <summary>
     /// Unity UI sample that uses <c>TitleStoragemanager</c> to demo features.  Can be used as a template or starting point for implementing Title Storage features.

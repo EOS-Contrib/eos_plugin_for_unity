@@ -8,7 +8,7 @@ using UnityEditor.Callbacks;
 using UnityEditor.iOS.Xcode;
 
 using AppleAuth.Editor;
-using PlayEveryWare.EpicOnlineServices.Editor.Utility;
+using Epic.OnlineServices.UnityPlugin.Editor.Utility;
 
 public class EOSSignInWithAppleOnPostProcess_iOS
 {

@@ -29,7 +29,7 @@
 #include <unordered_map>
 #include <iostream>
 
-namespace pew::eos::logging
+namespace eos::unityplugin::logging
 {
     FILE* s_log_file = nullptr;
     std::vector<std::string> buffered_output;
@@ -69,7 +69,7 @@ namespace pew::eos::logging
         }
     }
 
-    PEW_EOS_API_FUNC(void) global_log_flush_with_function(const log_flush_function_t log_flush_function)
+    EOS_UNITYPLUGIN_API_FUNC(void) global_log_flush_with_function(const log_flush_function_t log_flush_function)
     {
         if (!buffered_output.empty())
         {
@@ -96,7 +96,7 @@ namespace pew::eos::logging
      * stdout.
      * \param mirror Whether to mirror log statements to stdout.
      */
-    PEW_EOS_API_FUNC(void) set_mirror_to_stdout(const bool& mirror)
+    EOS_UNITYPLUGIN_API_FUNC(void) set_mirror_to_stdout(const bool& mirror)
     {
         s_mirror_to_stdout = mirror;
     }
@@ -146,7 +146,7 @@ namespace pew::eos::logging
         }
     }
 
-    PEW_EOS_API_FUNC(void) EOS_CALL eos_log_callback(const EOS_LogMessage* message)
+    EOS_UNITYPLUGIN_API_FUNC(void) EOS_CALL eos_log_callback(const EOS_LogMessage* message)
     {
         constexpr size_t final_timestamp_len = 32;
         char final_timestamp[final_timestamp_len] = { 0 };

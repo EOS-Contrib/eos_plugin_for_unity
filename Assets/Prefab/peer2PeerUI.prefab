@@ -444,8 +444,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 7443171737537963588}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIPeer2PeerMenu,
-          com.playeveryware.eos.samples
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIPeer2PeerMenu,
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: SetIdOnClick
         m_Mode: 1
         m_Arguments:
@@ -2634,12 +2634,12 @@ PrefabInstance:
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}
       propertyPath: m_OnSubmit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIPeer2PeerMenu, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIPeer2PeerMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}
       propertyPath: m_OnEndEdit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIPeer2PeerMenu, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIPeer2PeerMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}
@@ -2882,12 +2882,12 @@ PrefabInstance:
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}
       propertyPath: m_OnSubmit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIPeer2PeerMenu, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIPeer2PeerMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}
       propertyPath: m_OnEndEdit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIPeer2PeerMenu, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIPeer2PeerMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}

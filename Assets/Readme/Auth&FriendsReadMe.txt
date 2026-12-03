@@ -1,4 +1,4 @@
-PlayEveryWare Auth & Friends Epic Online Services Demo
+Auth & Friends Epic Online Services Demo
 
 This demo is intended to show the Friends function of the EOS Plugin for unity through a friends list application.
 A sample of the Friends interface can be found in the EOSFriendsManager script.

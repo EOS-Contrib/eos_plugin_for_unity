@@ -1,4 +1,4 @@
-using PlayEveryWare.EpicOnlineServices;
+using Epic.OnlineServices.UnityPlugin;
 using System;
 using System.Collections.Generic;
 using System.IO;

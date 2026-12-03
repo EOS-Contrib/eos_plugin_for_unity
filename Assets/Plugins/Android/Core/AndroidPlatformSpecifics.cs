@@ -34,7 +34,7 @@ using System.Diagnostics;
 
 #if UNITY_ANDROID && !UNITY_EDITOR
 
-namespace PlayEveryWare.EpicOnlineServices
+namespace Epic.OnlineServices.UnityPlugin
 {
     using Epic.OnlineServices.Platform;
 

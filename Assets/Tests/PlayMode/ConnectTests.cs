@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Connect
+namespace Epic.OnlineServices.UnityPlugin.Tests.Connect
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Achievements;
@@ -55,7 +55,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests.Connect
             eosObject = new GameObject();
             var eosManager = eosObject.AddComponent<EOSManager>();
 
-            UnitTestConfig config = EpicOnlineServices.Config.Get<UnitTestConfig>();
+            UnitTestConfig config = Epic.OnlineServices.UnityPlugin.Config.Get<UnitTestConfig>();
 
             // Auth login
             // This isn't what this test is testing, but we must first auth login before connect login

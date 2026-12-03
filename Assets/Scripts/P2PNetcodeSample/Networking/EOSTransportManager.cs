@@ -21,7 +21,7 @@
 */
 
 //#define EOS_TRANSPORTMANAGER_DEBUG
-namespace PlayEveryWare.EpicOnlineServices.Samples.Network
+namespace Epic.OnlineServices.UnityPlugin.Samples.Network
 {
     using System;
     using System.Collections.Generic;
@@ -36,7 +36,7 @@ namespace PlayEveryWare.EpicOnlineServices.Samples.Network
 
     using Epic.OnlineServices;
     using Epic.OnlineServices.P2P;
-    using PlayEveryWare.EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System.Text.RegularExpressions;
 
     public class EOSTransportManager : IEOSSubManager

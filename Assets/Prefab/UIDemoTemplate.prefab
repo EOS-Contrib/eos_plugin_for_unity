@@ -868,7 +868,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 2024807797137827538}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UILoginMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILoginMenu,
           Assembly-CSharp
         m_MethodName: OnLogoutButtonClick
         m_Mode: 1
@@ -3985,8 +3985,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 2777642506187137562}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UISideBarMenu,
-          com.playeveryware.eos.samples
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UISideBarMenu,
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnExitButtonClick
         m_Mode: 1
         m_Arguments:
@@ -5508,7 +5508,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 8579905889523644090}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLogLevelMenuItem,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLogLevelMenuItem,
           Assembly-CSharp
         m_MethodName: OnValueChanged
         m_Mode: 0
@@ -5539,8 +5539,8 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 8579905889523644090}
-          m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLogLevelMenuItem,
-            com.playeveryware.eos.samples
+          m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLogLevelMenuItem,
+            com.epicgames.eos.unityplugin.samples
           m_MethodName: OnSelect
           m_Mode: 1
           m_Arguments:
@@ -5556,8 +5556,8 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 8579905889523644090}
-          m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLogLevelMenuItem,
-            com.playeveryware.eos.samples
+          m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLogLevelMenuItem,
+            com.epicgames.eos.unityplugin.samples
           m_MethodName: OnPointerDown
           m_Mode: 1
           m_Arguments:
@@ -6036,8 +6036,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 2024807797137827538}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UILoginMenu,
-          com.playeveryware.eos.samples
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILoginMenu,
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnConnectLogoutRetryClicked
         m_Mode: 1
         m_Arguments:
@@ -8610,7 +8610,7 @@ PrefabInstance:
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}
       propertyPath: m_OnEndEdit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8911648706222086650, guid: 938b5e90c4f62df45a48e6b0b954e9f2,
         type: 3}

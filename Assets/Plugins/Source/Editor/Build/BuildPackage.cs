@@ -26,7 +26,7 @@ using System.IO;
 using UnityEngine;
 using UnityEditor.Build;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Build
+namespace Epic.OnlineServices.UnityPlugin.Editor.Build
 {
     using Utility;
 

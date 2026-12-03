@@ -1,4 +1,4 @@
-PlayEveryWare P2P Netcode Epic Online Services Demo
+P2P Netcode Epic Online Services Demo
 
 This demo is intended to show the use of the P2P functionality of the EOS Plugin for Unity as network transport layer for the Netcode for GameObjects plugin, through a simple networked application.
 The TransportLayer sample can be found in the EOSTransport script and uses the P2P functionality supplied in the EOSTransportManager script.

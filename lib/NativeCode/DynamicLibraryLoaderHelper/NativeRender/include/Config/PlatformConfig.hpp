@@ -36,7 +36,7 @@
 #include "Config/ClientCredentials.hpp"
 #include "Config/Config.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     /**
      * \brief Describes the configuration options for a platform that wants to

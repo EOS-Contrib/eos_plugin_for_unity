@@ -20,12 +20,12 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests
+namespace Epic.OnlineServices.UnityPlugin.Tests
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Auth;
     using Epic.OnlineServices.Connect;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using Samples;
     using Samples.Steam;
     using System;
@@ -149,7 +149,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests
                     };
                     attemptAuthenticationFunction = (Action<Result, ContinuanceToken> res) =>
                     {
-                        PlayEveryWare.EpicOnlineServices.Samples.Steam.SteamManager.Instance
+                        Epic.OnlineServices.UnityPlugin.Samples.Steam.SteamManager.Instance
                             .StartConnectLoginWithSteamSessionTicket(
                                 (Epic.OnlineServices.Connect.LoginCallbackInfo info) =>
                                 {
@@ -161,7 +161,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests
                     retrieveTokenFunction = SteamManager.Instance.RequestAppTicket;
                     attemptAuthenticationFunction = (Action<Result, ContinuanceToken> res) =>
                     {
-                        PlayEveryWare.EpicOnlineServices.Samples.Steam.SteamManager.Instance
+                        Epic.OnlineServices.UnityPlugin.Samples.Steam.SteamManager.Instance
                             .StartConnectLoginWithSteamAppTicket((Epic.OnlineServices.Connect.LoginCallbackInfo info) =>
                             {
                                 res?.Invoke(info.ResultCode, info.ContinuanceToken);
@@ -169,11 +169,11 @@ namespace PlayEveryWare.EpicOnlineServices.Tests
                     };
                     break;
                 case AuthenticationProviderToTest.Discord:
-                    retrieveTokenFunction = PlayEveryWare.EpicOnlineServices.Samples.Discord.DiscordManager.Instance
+                    retrieveTokenFunction = Epic.OnlineServices.UnityPlugin.Samples.Discord.DiscordManager.Instance
                         .RequestOAuth2Token;
                     attemptAuthenticationFunction = (Action<Result, ContinuanceToken> res) =>
                     {
-                        PlayEveryWare.EpicOnlineServices.Samples.Discord.DiscordManager.Instance.StartConnectLogin(
+                        Epic.OnlineServices.UnityPlugin.Samples.Discord.DiscordManager.Instance.StartConnectLogin(
                             (Epic.OnlineServices.Connect.LoginCallbackInfo info) =>
                             {
                                 res?.Invoke(info.ResultCode, info.ContinuanceToken);

@@ -20,9 +20,9 @@
  * SOFTWARE.
  */
 #if !EOS_DISABLE
-namespace PlayEveryWare.EpicOnlineServices.Editor.Build
+namespace Epic.OnlineServices.UnityPlugin.Editor.Build
 {
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System.IO;
     using UnityEditor;
     using UnityEditor.Build.Reporting;

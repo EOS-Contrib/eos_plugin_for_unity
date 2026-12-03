@@ -26,7 +26,7 @@ using UnityEditor;
 using UnityEditor.PackageManager;
 using UnityEditor.PackageManager.Requests;
 
-namespace PlayEveryWare.EpicOnlineServices.Samples.Network
+namespace Epic.OnlineServices.UnityPlugin.Samples.Network
 {
     [InitializeOnLoad]
     public class PackageInstallHelper_PostProcessing

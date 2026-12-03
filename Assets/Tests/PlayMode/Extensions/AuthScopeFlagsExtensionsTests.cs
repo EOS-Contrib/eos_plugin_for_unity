@@ -20,11 +20,11 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Extensions
+namespace Epic.OnlineServices.UnityPlugin.Tests.Extensions
 {
     using NUnit.Framework;
     using Epic.OnlineServices.Auth;
-    using EpicOnlineServices.Extensions;
+    using Epic.OnlineServices.UnityPlugin.Extensions;
 
     public class AuthScopeFlagsExtensionsTests : CustomMappedEnumTestBase<AuthScopeFlags>
     {

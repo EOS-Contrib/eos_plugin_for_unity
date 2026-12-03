@@ -1,4 +1,4 @@
-PlayEveryWare Sessions & Matchmaking Epic Online Services Demo
+Sessions & Matchmaking Epic Online Services Demo
 
 This demo is intended to show the Sessions & Matchmaking function of the EOS Plugin for Unity through a faux session an matchmaking application.
 A sample of the Sessions interface can be found in the EOSSessionsManager script.

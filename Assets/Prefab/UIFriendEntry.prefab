@@ -419,7 +419,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 3086061603075623266}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIFriendEntry,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIFriendEntry,
           Assembly-CSharp
         m_MethodName: FriendInteractOnClickHandler
         m_Mode: 1

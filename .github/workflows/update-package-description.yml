@@ -39,7 +39,7 @@ jobs:
         run: |
           import json
 
-          package_json_path = 'com.playeveryware.eos/package.json'
+          package_json_path = 'com.epicgames.eos.unityplugin/package.json'
           with open(package_json_path, 'r') as file:
               data = json.load(file)
 

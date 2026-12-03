@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.Auth
+namespace Epic.OnlineServices.UnityPlugin.Tests.Auth
 {
     using Epic.OnlineServices;
     using Epic.OnlineServices.Achievements;
@@ -55,7 +55,7 @@ namespace PlayEveryWare.EpicOnlineServices.Tests.Auth
             eosObject = new GameObject();
             var eosManager = eosObject.AddComponent<EOSManager>();
 
-            UnitTestConfig config = EpicOnlineServices.Config.Get<UnitTestConfig>();
+            UnitTestConfig config = Epic.OnlineServices.UnityPlugin.Config.Get<UnitTestConfig>();
 
             // Initial Auth login
             LoginCallbackInfo? loginResult = null;

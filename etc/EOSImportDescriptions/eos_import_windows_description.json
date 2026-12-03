@@ -1,8 +1,8 @@
 {
     "source_to_dest": [
-        {"src":"SDK/Source/Generated/Windows/*.cs", "dest": "com.playeveryware.eos/Runtime/EOS_SDK/Generated/Windows/"},
-        {"src":"SDK/Source/Generated/Windows/Platform/*.cs", "dest": "com.playeveryware.eos/Runtime/EOS_SDK/Generated/Windows/Platform/"},
-        {"src":"SDK/Source/Generated/Windows/IntegratedPlatform/*.cs", "dest": "com.playeveryware.eos/Runtime/EOS_SDK/Generated/Windows/IntegratedPlatform/"},
+        {"src":"SDK/Source/Generated/Windows/*.cs", "dest": "com.epicgames.eos.unityplugin/Runtime/EOS_SDK/Generated/Windows/"},
+        {"src":"SDK/Source/Generated/Windows/Platform/*.cs", "dest": "com.epicgames.eos.unityplugin/Runtime/EOS_SDK/Generated/Windows/Platform/"},
+        {"src":"SDK/Source/Generated/Windows/IntegratedPlatform/*.cs", "dest": "com.epicgames.eos.unityplugin/Runtime/EOS_SDK/Generated/Windows/IntegratedPlatform/"},
 
         {"src": "SDK/Bin/EOSSDK-Win64-Shipping.dll", "dest": "Assets/Plugins/Windows/x64/"},
         {"src": "SDK/Bin/EOSSDK-Win64-Shippingarm64.dll", "dest": "Assets/Plugins/Windows/ARM64/"},

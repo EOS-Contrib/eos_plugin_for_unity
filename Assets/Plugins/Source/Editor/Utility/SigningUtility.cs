@@ -26,7 +26,7 @@ using UnityEngine;
 using UnityEditor;
 using System.IO;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor
+namespace Epic.OnlineServices.UnityPlugin.Editor
 {
     using Config;
     using System;
@@ -37,7 +37,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor
         [MenuItem("EOS Plugin/Advanced/Sign DLLs")]
         static async Task SignAllDLLs()
         {
-            var signConfig = await EpicOnlineServices.Config.GetAsync<SigningConfig>();
+            var signConfig = await Epic.OnlineServices.UnityPlugin.Config.GetAsync<SigningConfig>();
 
             // stop if there are no dlls to sign
             if (signConfig.dllPaths == null)
@@ -57,7 +57,7 @@ namespace PlayEveryWare.EpicOnlineServices.Editor
 #if UNITY_EDITOR_WIN
             try
             {
-                var signConfig = await EpicOnlineServices.Config.GetAsync<SigningConfig>();
+                var signConfig = await Epic.OnlineServices.UnityPlugin.Config.GetAsync<SigningConfig>();
                 return (signConfig.dllPaths != null);
             }
             catch (Exception e)

@@ -26,21 +26,21 @@ using UnityEngine;
 using UnityEditor;
 
 // make lines a little shorter
-using UPMUtility = PlayEveryWare.EpicOnlineServices.Editor.Utility.UnityPackageCreationUtility;
+using UPMUtility = Epic.OnlineServices.UnityPlugin.Editor.Utility.UnityPackageCreationUtility;
 
 using System;
 
-namespace PlayEveryWare.EpicOnlineServices.Editor.Windows
+namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
     using Config;
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System.Collections.Generic;
     using System.IO;
     using System.Threading;
     using System.Threading.Tasks;
     using UnityEditorInternal;
     using Utility;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     [Serializable]
     public class CreatePackageWindow : EOSEditorWindow

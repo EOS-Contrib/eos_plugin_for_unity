@@ -49,7 +49,7 @@
     <ClInclude Include="include\string_helpers.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="include\PEW_EOS_Defines.h">
+    <ClInclude Include="include\EOS_UnityPlugin_Defines.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="include\Config\ClientCredentials.hpp">

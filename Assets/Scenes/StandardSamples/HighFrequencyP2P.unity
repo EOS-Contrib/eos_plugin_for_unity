@@ -2484,14 +2484,14 @@ PrefabInstance:
     - target: {fileID: 1705572511011444376, guid: a220aff7b274a4e4d8e544ddb95f8002,
         type: 3}
       propertyPath: m_OnSubmit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIHighFrequencyPeer2PeerMenu,
-        com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
+        com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 1705572511011444376, guid: a220aff7b274a4e4d8e544ddb95f8002,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIHighFrequencyPeer2PeerMenu,
-        com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
+        com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 1705572511011444376, guid: a220aff7b274a4e4d8e544ddb95f8002,
         type: 3}
@@ -2586,14 +2586,14 @@ PrefabInstance:
     - target: {fileID: 2037710581722475325, guid: a220aff7b274a4e4d8e544ddb95f8002,
         type: 3}
       propertyPath: m_OnSubmit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIHighFrequencyPeer2PeerMenu,
-        com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
+        com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 2037710581722475325, guid: a220aff7b274a4e4d8e544ddb95f8002,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIHighFrequencyPeer2PeerMenu,
-        com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
+        com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 2037710581722475325, guid: a220aff7b274a4e4d8e544ddb95f8002,
         type: 3}

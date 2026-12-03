@@ -20,13 +20,13 @@
  * SOFTWARE.
  */
 
-using PlayEveryWare.EpicOnlineServices.Tests.Editor;
+using Epic.OnlineServices.UnityPlugin.Tests.Editor;
 using UnityEditor.TestTools;
 using UnityEngine.TestTools;
 
 [assembly: TestPlayerBuildModifier(typeof(TestPlayerModeSetup))]
 [assembly: PostBuildCleanup(typeof(TestPlayerModeSetup))]
-namespace PlayEveryWare.EpicOnlineServices.Tests.Editor
+namespace Epic.OnlineServices.UnityPlugin.Tests.Editor
 {
     using System;
     using System.IO;

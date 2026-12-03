@@ -16,7 +16,7 @@
       {"src": "Assets/EOS/*.png",                                   "dest": "Runtime/EOS/" },
                                                                                 
       {"src": "Assets/Plugins/*",                                   "dest": "Runtime/"            },
-      {"src": "com.playeveryware.eos/*",                            "dest": "", "recursive": true },
+      {"src": "com.epicgames.eos.unityplugin/*",                            "dest": "", "recursive": true },
                                                         
       {"src": "Assets/Plugins/Source/Editor/*",                     "dest": "Editor/"               },
       {"src": "Assets/Plugins/Source/Editor/Build/*",               "dest": "Editor/Build/"         },

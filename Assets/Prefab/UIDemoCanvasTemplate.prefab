@@ -825,7 +825,7 @@ PrefabInstance:
     - target: {fileID: 1522717965005631023, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 1522717965005631023, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
@@ -915,7 +915,7 @@ PrefabInstance:
     - target: {fileID: 2251809843630840943, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2251809843630840943, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
@@ -1405,7 +1405,7 @@ PrefabInstance:
     - target: {fileID: 4072375486631103423, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4072375486631103423, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
@@ -1641,7 +1641,7 @@ PrefabInstance:
     - target: {fileID: 4485657982638497787, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4485657982638497787, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
@@ -2256,7 +2256,7 @@ PrefabInstance:
     - target: {fileID: 8645246012567948736, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8645246012567948736, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
@@ -2376,12 +2376,12 @@ PrefabInstance:
     - target: {fileID: 8974912701719429589, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnSubmit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8974912701719429589, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
       propertyPath: m_OnEndEdit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog, Assembly-CSharp
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8974912701719429589, guid: 0cee138bae5340949999ffb32f0a1963,
         type: 3}
@@ -2556,7 +2556,7 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 1663040345575031225}
-          m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog,
+          m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog,
             Assembly-CSharp
           m_MethodName: OnScollDragBegin
           m_Mode: 1
@@ -2573,7 +2573,7 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 1663040345575031225}
-          m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIDebugLog,
+          m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLog,
             Assembly-CSharp
           m_MethodName: OnScollDragEnd
           m_Mode: 1

@@ -29,7 +29,7 @@
 
 using UnityEngine;
 
-namespace PlayEveryWare.EpicOnlineServices.Samples.Steam
+namespace Epic.OnlineServices.UnityPlugin.Samples.Steam
 {
     public class SteamManager : MonoBehaviour
     {

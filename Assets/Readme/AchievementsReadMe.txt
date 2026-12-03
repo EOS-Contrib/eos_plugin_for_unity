@@ -1,4 +1,4 @@
-PlayEveryWare Achievements Epic Online Services Demo
+Achievements Epic Online Services Demo
 
 This demo is intended to show the Achievement function of the EOS Plugin for Unity through an achievement display application.
 A sample of the Achievement interface can be found in the EOSAchievementManager script.

@@ -20,12 +20,12 @@
  * SOFTWARE.
  */
 
-namespace PlayEveryWare.EpicOnlineServices.Tests.IntegrationTests
+namespace Epic.OnlineServices.UnityPlugin.Tests.IntegrationTests
 {
     using NUnit.Framework;
     using System.Collections;
     using UnityEngine.TestTools;
-    using PlayEveryWare.EpicOnlineServices.Samples;
+    using Epic.OnlineServices.UnityPlugin.Samples;
     using System;
     using System.Text;
     using System.Collections.Generic;

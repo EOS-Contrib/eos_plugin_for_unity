@@ -139,7 +139,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 3912250522102205713}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIAchievementsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIAchievementsMenu,
           Assembly-CSharp
         m_MethodName: OnDefinitionIdButtonClicked
         m_Mode: 0
@@ -196,7 +196,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1068329455474885851}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIAchievementButton,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIAchievementButton,
           Assembly-CSharp
         m_MethodName: OnButtonClicked
         m_Mode: 1
@@ -426,7 +426,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 3912250522102205713}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIAchievementsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIAchievementsMenu,
           Assembly-CSharp
         m_MethodName: UnlockAchievement
         m_Mode: 1
@@ -1491,7 +1491,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 3912250522102205713}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIAchievementsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIAchievementsMenu,
           Assembly-CSharp
         m_MethodName: OnRefreshDataClicked
         m_Mode: 1
@@ -1878,7 +1878,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 3912250522102205713}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIAchievementsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIAchievementsMenu,
           Assembly-CSharp
         m_MethodName: IncrementLoginStat
         m_Mode: 1
@@ -1978,7 +1978,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 3912250522102205713}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UIAchievementsMenu,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIAchievementsMenu,
           Assembly-CSharp
         m_MethodName: OnShowDefinitionChanged
         m_Mode: 0

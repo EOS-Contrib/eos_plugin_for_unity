@@ -125,7 +125,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 5584808239432292565}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UICustomInviteEntry,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UICustomInviteEntry,
           Assembly-CSharp
         m_MethodName: OnRejectButtonClicked
         m_Mode: 1
@@ -874,7 +874,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 5584808239432292565}
-        m_TargetAssemblyTypeName: PlayEveryWare.EpicOnlineServices.Samples.UICustomInviteEntry,
+        m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UICustomInviteEntry,
           Assembly-CSharp
         m_MethodName: OnAcceptButtonClicked
         m_Mode: 1

@@ -27,7 +27,7 @@
 #include <vector>
 #include <filesystem>
 
-namespace pew::eos::string_helpers
+namespace eos::unityplugin::string_helpers
 {
     /**
        * \brief Trims the whitespace from the beginning and end of a string.
