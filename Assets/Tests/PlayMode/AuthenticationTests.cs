@@ -55,7 +55,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests.Auth
             eosObject = new GameObject();
             var eosManager = eosObject.AddComponent<EOSManager>();
 
-            UnitTestConfig config = EpicOnlineServices.Config.Get<UnitTestConfig>();
+            UnitTestConfig config = Epic.OnlineServices.UnityPlugin.Config.Get<UnitTestConfig>();
 
             // Initial Auth login
             LoginCallbackInfo? loginResult = null;

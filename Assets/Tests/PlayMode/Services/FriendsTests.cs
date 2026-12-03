@@ -30,7 +30,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests.Services.Friends
     using Epic.OnlineServices.UI;
     using Epic.OnlineServices.UserInfo;
     using NUnit.Framework;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using System.Collections;
     using System.Text.RegularExpressions;
     using UnityEngine;

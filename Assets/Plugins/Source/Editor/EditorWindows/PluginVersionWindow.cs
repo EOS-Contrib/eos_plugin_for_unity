@@ -27,7 +27,7 @@ using UnityEngine;
 
 namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using JsonUtility = Epic.OnlineServices.UnityPlugin.Utility.JsonUtility;
 
     /// <summary>

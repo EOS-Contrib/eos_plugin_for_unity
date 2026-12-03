@@ -23,7 +23,7 @@
 namespace Epic.OnlineServices.UnityPlugin.Tests.Extensions
 {
     using Epic.OnlineServices.IntegratedPlatform;
-    using EpicOnlineServices.Extensions;
+    using Epic.OnlineServices.UnityPlugin.Extensions;
     using NUnit.Framework;
 
     public class IntegratedPlatformManagementFlagsExtensionsTests : CustomMappedEnumTestBase<IntegratedPlatformManagementFlags>

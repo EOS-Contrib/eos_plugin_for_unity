@@ -25,7 +25,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests
     using Epic.OnlineServices;
     using Epic.OnlineServices.Auth;
     using Epic.OnlineServices.Connect;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using Samples;
     using Samples.Steam;
     using System;

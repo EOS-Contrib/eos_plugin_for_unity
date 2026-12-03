@@ -28,7 +28,7 @@ namespace Epic.OnlineServices.UnityPlugin.Utility
     using Epic.OnlineServices.Platform;
     using Extensions;
     using System;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
 #if !EXTERNAL_TO_UNITY
     using UnityEngine;

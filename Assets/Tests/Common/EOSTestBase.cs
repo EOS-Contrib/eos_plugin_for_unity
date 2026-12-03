@@ -117,7 +117,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests
 
             _initialized = true;
 
-            UnitTestConfig config = EpicOnlineServices.Config.Get<UnitTestConfig>();
+            UnitTestConfig config = Epic.OnlineServices.UnityPlugin.Config.Get<UnitTestConfig>();
 
             // Using DevAuth for local testing.
             // Need to make this use Password on a build machine to make it

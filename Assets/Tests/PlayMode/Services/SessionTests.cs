@@ -25,7 +25,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests.Services.Sessions
     using Epic.OnlineServices;
     using Epic.OnlineServices.Sessions;
     using NUnit.Framework;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using System.Collections;
     using UnityEngine;
     using UnityEngine.TestTools;

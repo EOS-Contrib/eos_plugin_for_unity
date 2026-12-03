@@ -42,7 +42,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor
     /// interface to edit for.
     /// </typeparam>
     public class ConfigEditor<T> : IConfigEditor where T :
-        EpicOnlineServices.Config
+        Epic.OnlineServices.UnityPlugin.Config
     {
         /// <summary>
         /// The string to use for the label for the config editor.
@@ -171,7 +171,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor
                 return;
             }
 
-            config = await EpicOnlineServices.Config.GetAsync<T>();
+            config = await Epic.OnlineServices.UnityPlugin.Config.GetAsync<T>();
         }
 
         public void Load()

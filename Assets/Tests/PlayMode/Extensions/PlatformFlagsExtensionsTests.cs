@@ -24,7 +24,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests.Extensions
 {
     using NUnit.Framework;
     using Epic.OnlineServices.Platform;
-    using EpicOnlineServices.Extensions;
+    using Epic.OnlineServices.UnityPlugin.Extensions;
 
     public class PlatformFlagsExtensionsTests : CustomMappedEnumTestBase<PlatformFlags>
     { 

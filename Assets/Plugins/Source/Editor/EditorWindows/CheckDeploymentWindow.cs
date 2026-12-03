@@ -28,7 +28,7 @@ using UnityEngine;
 
 namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
 
     [Serializable]
     public class CheckDeploymentWindow : EOSEditorWindow

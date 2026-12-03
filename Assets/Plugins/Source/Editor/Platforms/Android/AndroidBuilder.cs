@@ -34,7 +34,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Build
     using UnityEditor;
     using UnityEditor.Build.Reporting;
     using UnityEngine;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
     public class AndroidBuilder : PlatformSpecificBuilder
     {
         public AndroidBuilder() : base("Plugins/Android", BuildTarget.Android) { }

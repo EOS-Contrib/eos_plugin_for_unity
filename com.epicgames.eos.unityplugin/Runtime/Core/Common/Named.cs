@@ -22,7 +22,7 @@
 
 namespace Epic.OnlineServices.UnityPlugin.Common
 {
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System;
     using System.Collections.Generic;
     

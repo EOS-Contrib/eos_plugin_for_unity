@@ -26,7 +26,7 @@ namespace Epic.OnlineServices.UnityPlugin.Samples
     using UnityEngine.UI;
     using System.Collections.Generic;
     using Epic.OnlineServices;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using Config = Epic.OnlineServices.UnityPlugin.Config;
     using static Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler;
 

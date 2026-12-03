@@ -24,8 +24,8 @@
 
 namespace Epic.OnlineServices.UnityPlugin.Tests.Editor
 {
-    using EpicOnlineServices.Editor;
-    using EpicOnlineServices.Editor.Windows;
+    using Epic.OnlineServices.UnityPlugin.Editor;
+    using Epic.OnlineServices.UnityPlugin.Editor.Windows;
     using System.Threading.Tasks;
     using UnityEditor;
     using UnityEngine;

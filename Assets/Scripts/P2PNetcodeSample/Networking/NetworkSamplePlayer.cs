@@ -26,7 +26,7 @@ namespace Epic.OnlineServices.UnityPlugin.Samples.Network
     using UnityEngine;
     using UnityEngine.UI;
     using Epic.OnlineServices;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     
 #if COM_UNITY_MODULE_NETCODE
     using Unity.Netcode;

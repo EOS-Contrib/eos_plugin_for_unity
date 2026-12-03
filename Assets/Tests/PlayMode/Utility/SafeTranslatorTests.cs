@@ -22,7 +22,7 @@
 
 namespace Epic.OnlineServices.UnityPlugin.Tests.Utility
 {
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using NUnit.Framework;
 
     public class SafeTranslatorTests

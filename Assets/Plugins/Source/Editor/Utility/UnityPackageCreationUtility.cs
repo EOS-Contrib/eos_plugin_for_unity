@@ -34,11 +34,11 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
 {
     using Build;
     using Config;
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System;
     using System.Threading;
     using System.Threading.Tasks;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     // Helper to allow for StartCoroutine to be used from a static context
     public class CoroutineExecutor : MonoBehaviour { }

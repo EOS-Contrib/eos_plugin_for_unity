@@ -29,7 +29,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Build
     using Extensions;
 #endif
     using Config;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
     using System;
     using System.IO;
     using UnityEditor;

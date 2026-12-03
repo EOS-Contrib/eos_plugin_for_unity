@@ -24,7 +24,7 @@
 
 namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using UnityEngine;
     using UnityEditor;
     using System;
@@ -54,7 +54,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
         }
         protected override void Setup()
         {
-            currentLogLevelConfig = EpicOnlineServices.Config.Get<LogLevelConfig>();
+            currentLogLevelConfig = Epic.OnlineServices.UnityPlugin.Config.Get<LogLevelConfig>();
 
             // Config.Get<T> only guarantees T to be not null, but not for its members
             if (currentLogLevelConfig.LogCategoryLevelPairs == null) 

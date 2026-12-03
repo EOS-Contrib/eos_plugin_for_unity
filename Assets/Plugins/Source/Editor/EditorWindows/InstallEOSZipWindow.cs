@@ -32,7 +32,7 @@ using System;
 namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 {
     using Build;
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using System.Threading.Tasks;
     using Utility;
 

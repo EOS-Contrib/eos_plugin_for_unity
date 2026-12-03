@@ -26,7 +26,7 @@ namespace Epic.OnlineServices.UnityPlugin.Tests.Services.Leaderboard
     using Epic.OnlineServices.Leaderboards;
     using Epic.OnlineServices.Stats;
     using NUnit.Framework;
-    using EpicOnlineServices;
+    using Epic.OnlineServices.UnityPlugin;
     using System;
     using System.Collections;
     using UnityEngine;

@@ -44,7 +44,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
     using UnityEngine;
     using Utility;
 
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     using Random = System.Random;
 

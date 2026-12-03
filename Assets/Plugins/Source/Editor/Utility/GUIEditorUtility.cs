@@ -30,7 +30,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
     using Epic.OnlineServices.Platform;
 #endif
 
-    using EpicOnlineServices.Utility;
+    using Epic.OnlineServices.UnityPlugin.Utility;
     using Epic.OnlineServices.UnityPlugin.Editor.Windows;
     using System;
     using System.Collections.Generic;
@@ -40,7 +40,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Utility
     using UnityEditor;
     using UnityEditorInternal;
     using UnityEngine;
-    using Config = EpicOnlineServices.Config;
+    using Config = Epic.OnlineServices.UnityPlugin.Config;
 
     public static class GUIEditorUtility
     {
