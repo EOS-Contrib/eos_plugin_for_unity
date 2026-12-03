@@ -1,4 +1,4 @@
-PlayEveryWare EOS Performance Stress Test
+EOS Performance Stress Test
 
 This demo is intended to show the plugin and overlay works under a simulated load
 

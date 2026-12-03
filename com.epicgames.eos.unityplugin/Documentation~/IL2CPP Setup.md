@@ -33,11 +33,11 @@ You should perform this step if **any of the following are true**:
 <linker>
 <assembly fullname="Newtonsoft.Json" preserve="all" />
 <assembly fullname="com.epicgames.eos.unityplugin.core">
-    <type fullname="PlayEveryWare.EpicOnlineServices.ListOfStringsToPlatformFlags" preserve="all"/>
-    <type fullname="PlayEveryWare.EpicOnlineServices.ListOfStringsToAuthScopeFlags" preserve="all"/>
-    <type fullname="PlayEveryWare.EpicOnlineServices.ListOfStringsToIntegratedPlatformManagementFlags" preserve="all"/>
-    <type fullname="PlayEveryWare.EpicOnlineServices.ListOfStringsToInputStateButtonFlags" preserve="all"/>
-    <type fullname="PlayEveryWare.EpicOnlineServices.StringToTypeConverter`1" preserve="all"/>
+    <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToPlatformFlags" preserve="all"/>
+    <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToAuthScopeFlags" preserve="all"/>
+    <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToIntegratedPlatformManagementFlags" preserve="all"/>
+    <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToInputStateButtonFlags" preserve="all"/>
+    <type fullname="Epic.OnlineServices.UnityPlugin.StringToTypeConverter`1" preserve="all"/>
 </assembly>
 </linker>
 ```

@@ -146,7 +146,7 @@ Next we create the C# wrappers that calls the java code, and use `AndroidJavaPro
 ```cs
 using UnityEngine;
 
-namespace PlayEveryWare.EpicOnlineServices.Samples
+namespace Epic.OnlineServices.UnityPlugin.Samples
 {
     public class SignInWithGoogleManager : MonoBehaviour
     {

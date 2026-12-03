@@ -1,4 +1,4 @@
-PlayEveryWare Leaderboard Epic Online Services Demo
+Leaderboard Epic Online Services Demo
 
 This demo is intended to show the Leaderboard function of the EOS Plugin for Unity through a leaderboard display application.
 A sample of the Leaderboard interface can be found in the EOSLeaderboardManager script.

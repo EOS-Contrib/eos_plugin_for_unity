@@ -1,5 +1,5 @@
 ## Description of this directory
-These files are for use by the Packaging tool in the PEW EOS Samples repo.
+These files are for use by the Packaging tool in the EOS Plugin for Unity repo.
 They allow a user to specify specific files to include in a UPM package, a
 .unitypackage, or to export to a directory. 
 
