@@ -32,7 +32,7 @@
 #include "logging.h"
 #include "string_helpers.h"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     /**
      * \brief Used to describe the functions needed to make an object both

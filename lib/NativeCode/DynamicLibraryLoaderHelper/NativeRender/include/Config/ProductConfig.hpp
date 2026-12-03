@@ -31,7 +31,7 @@
 #include "Config/ProductionEnvironments.hpp"
 #include "Config/ClientCredentials.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     struct ProductConfig final : Config
     {

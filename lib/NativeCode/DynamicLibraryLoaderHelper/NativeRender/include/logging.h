@@ -27,25 +27,25 @@
 #include <string>
 #include <eos_logging.h>
 
-#include "PEW_EOS_Defines.h"
+#include "EOS_UnityPlugin_Defines.h"
 
 /**
   * \brief Forward declarations
   */
 enum class EOS_ELogLevel;
 
-namespace pew::eos::logging
+namespace eos::unityplugin::logging
 {
     typedef void (*log_flush_function_t)(const char* str);
 
-    PEW_EOS_API_FUNC(void) set_mirror_to_stdout(const bool& mirror);
+    EOS_UNITYPLUGIN_API_FUNC(void) set_mirror_to_stdout(const bool& mirror);
 
     /**
      * \brief Allows an option to be set that will mirror the log messages to
      * stdout.
      * \param mirror Whether to mirror log statements to stdout.
      */
-    PEW_EOS_API_FUNC(void) set_mirror_to_stdout(const bool& mirror);
+    EOS_UNITYPLUGIN_API_FUNC(void) set_mirror_to_stdout(const bool& mirror);
 
     /**
      * @brief Converts an EOS log level to its corresponding string representation.
@@ -66,7 +66,7 @@ namespace pew::eos::logging
      *
      * @param log_flush_function The function to call for each log message in the buffer.
      */
-    PEW_EOS_API_FUNC(void) global_log_flush_with_function(log_flush_function_t log_flush_function);
+    EOS_UNITYPLUGIN_API_FUNC(void) global_log_flush_with_function(log_flush_function_t log_flush_function);
 
     /**
      * @brief Converts a log level string to its corresponding EOS log level enumeration.
@@ -114,7 +114,7 @@ namespace pew::eos::logging
      *
      * @param message The log message provided by the EOS SDK.
      */
-    PEW_EOS_API_FUNC(void) EOS_CALL eos_log_callback(const EOS_LogMessage* message);
+    EOS_UNITYPLUGIN_API_FUNC(void) EOS_CALL eos_log_callback(const EOS_LogMessage* message);
 
     /**
      * @brief Opens a log file for writing.

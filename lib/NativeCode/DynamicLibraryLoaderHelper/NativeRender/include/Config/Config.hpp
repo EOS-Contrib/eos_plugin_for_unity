@@ -37,7 +37,7 @@
 #include "Config/Serializable.hpp"
 #include "Config/Version.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     /**
      * \brief Used to describe information and functionality that is common to

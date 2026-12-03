@@ -26,7 +26,7 @@
 #pragma once
 #include <map>
 
-namespace pew::eos
+namespace eos::unityplugin
 {
     /**
      * \brief Maps string values to specific auth scope flags defined within the

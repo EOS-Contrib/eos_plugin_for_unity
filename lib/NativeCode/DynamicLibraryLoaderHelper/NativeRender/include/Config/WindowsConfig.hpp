@@ -27,7 +27,7 @@
 
 #include "include/Config/PlatformConfig.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     struct WindowsConfig final : PlatformConfig
     {

@@ -43,7 +43,7 @@ const char* pick_if_32bit_else(const char* choice_if_32bit, const char* choice_i
 #endif
 }
 
-namespace pew::eos::eos_library_helpers
+namespace eos::unityplugin::eos_library_helpers
 {
     typedef void (EOS_CALL* EOS_Platform_Release_t)(EOS_HPlatform Handle);
 

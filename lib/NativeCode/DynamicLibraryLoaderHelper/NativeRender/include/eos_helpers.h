@@ -24,26 +24,26 @@
 
 #pragma once
 #include "Windows/eos_Windows.h"
-#include "PEW_EOS_Defines.h"
+#include "EOS_UnityPlugin_Defines.h"
 #include <eos_types.h>
 
 #include "Config/PlatformConfig.hpp"
 #include "Config/ProductConfig.hpp"
 
 
-namespace pew::eos
+namespace eos::unityplugin
 {
-    using namespace pew::eos::config;
+    using namespace eos::unityplugin::config;
 
 #if PLATFORM_32BITS
 #pragma comment(linker, "/export:_UnityPluginUnload=_UnityPluginUnload@0")
 #endif
-    PEW_EOS_API_FUNC(void) UnityPluginUnload();
+    EOS_UNITYPLUGIN_API_FUNC(void) UnityPluginUnload();
 
 #if PLATFORM_32BITS
 #pragma comment(linker, "/export:UnityPluginLoad=_UnityPluginLoad@4")
 #endif
-    PEW_EOS_API_FUNC(void) UnityPluginLoad(void*);
+    EOS_UNITYPLUGIN_API_FUNC(void) UnityPluginLoad(void*);
 
     /**
      * @brief Retrieves the EOS platform interface handle.
@@ -52,7 +52,7 @@ namespace pew::eos
      *
      * @return A pointer to the EOS platform interface handle.
      */
-    PEW_EOS_API_FUNC(void*) EOS_GetPlatformInterface();
+    EOS_UNITYPLUGIN_API_FUNC(void*) EOS_GetPlatformInterface();
 
     /**
      * @brief Sets the log level for the EOS SDK based on the configuration file.
@@ -95,13 +95,13 @@ namespace pew::eos
      * @brief Returns the structure used to initialize the EOS SDK based on the
      *        configuration values stored in JSON.
      */
-    PEW_EOS_API_FUNC(EOS_InitializeOptions) PEW_EOS_Get_InitializeOptions();
+    EOS_UNITYPLUGIN_API_FUNC(EOS_InitializeOptions) EOS_UNITYPLUGIN_Get_InitializeOptions();
 
     /**
      * @brief Returns the structure used to create the EOS SDK based on the 
      *        configuration values stored in JSON.
      */
-    PEW_EOS_API_FUNC(EOS_Platform_Options) PEW_EOS_Get_CreateOptions();
+    EOS_UNITYPLUGIN_API_FUNC(EOS_Platform_Options) EOS_UNITYPLUGIN_Get_CreateOptions();
 #endif
 
     /**

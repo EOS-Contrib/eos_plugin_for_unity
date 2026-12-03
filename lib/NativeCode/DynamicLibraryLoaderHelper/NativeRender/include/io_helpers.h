@@ -35,7 +35,7 @@
   * obtaining the path to the current module and resolving relative paths.
   */
 
-namespace pew::eos::io_helpers
+namespace eos::unityplugin::io_helpers
 {
     /**
      * @brief Retrieves the file path of a specified module as a dynamically allocated string.
@@ -141,5 +141,5 @@ namespace pew::eos::io_helpers
         // Return false if the value wasn't set on the command line.
         return false;
     }
-} // namespace pew::eos::io_helpers
+} // namespace eos::unityplugin::io_helpers
 #endif

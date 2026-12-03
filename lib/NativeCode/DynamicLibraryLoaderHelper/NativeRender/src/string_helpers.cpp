@@ -29,7 +29,7 @@
 #include <filesystem>
 #include "string_helpers.h"
 
-namespace pew::eos::string_helpers
+namespace eos::unityplugin::string_helpers
 {
     std::string trim(const std::string& str)
     {

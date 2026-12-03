@@ -37,8 +37,8 @@
 #include "Config/WindowsConfig.hpp"
 #include <clocale>
 
-using namespace pew::eos;
-using namespace pew::eos::eos_library_helpers;
+using namespace eos::unityplugin;
+using namespace eos::unityplugin::eos_library_helpers;
 
 using FSig_ApplicationWillShutdown = void (__stdcall *)(void);
 FSig_ApplicationWillShutdown FuncApplicationWillShutdown = nullptr;
@@ -104,7 +104,7 @@ bool IsConsoleApp()
 #if PLATFORM_32BITS
 #pragma comment(linker, "/export:UnityPluginLoad=_UnityPluginLoad@4")
 #endif
-PEW_EOS_API_FUNC(void) UnityPluginLoad(void* arg)
+EOS_UNITYPLUGIN_API_FUNC(void) UnityPluginLoad(void* arg)
 {
 #if _DEBUG
     if (!IsDebuggerPresent() && !IsConsoleApp())
@@ -167,7 +167,7 @@ PEW_EOS_API_FUNC(void) UnityPluginLoad(void* arg)
 #if PLATFORM_32BITS
 #pragma comment(linker, "/export:_UnityPluginUnload=_UnityPluginUnload@0")
 #endif
-PEW_EOS_API_FUNC(void) UnityPluginUnload()
+EOS_UNITYPLUGIN_API_FUNC(void) UnityPluginUnload()
 {
     if (FuncApplicationWillShutdown != nullptr)
     {

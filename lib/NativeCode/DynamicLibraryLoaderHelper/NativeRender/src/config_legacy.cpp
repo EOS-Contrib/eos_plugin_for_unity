@@ -27,10 +27,10 @@
 #include "json_helpers.h"
 #include "logging.h"
 
-using namespace pew::eos::config_legacy;
-using namespace pew::eos::json_helpers;
+using namespace eos::unityplugin::config_legacy;
+using namespace eos::unityplugin::json_helpers;
 
-namespace pew::eos::config_legacy
+namespace eos::unityplugin::config_legacy
 {
     /**
      * \brief Function that gets the config as a JSON string.

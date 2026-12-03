@@ -38,9 +38,9 @@
 #include "Config/SteamConfig.hpp"
 #include "Config/WindowsConfig.hpp"
 
-namespace pew::eos
+namespace eos::unityplugin
 {
-    PEW_EOS_API_FUNC(void*) EOS_GetPlatformInterface()
+    EOS_UNITYPLUGIN_API_FUNC(void*) EOS_GetPlatformInterface()
     {
         return eos_library_helpers::eos_platform_handle;
     }
@@ -266,7 +266,7 @@ namespace pew::eos
     static bool initialize_steam_api(void* steam_dll_handle, const std::string& function_name)
     {
         // Get a pointer to the specified SteamAPI_Init function within the steam library.
-        const auto SteamAPI_Init_Fn = pew::eos::eos_library_helpers::load_function_with_name<SteamAPI_Init_t>(steam_dll_handle, function_name.c_str());
+        const auto SteamAPI_Init_Fn = eos::unityplugin::eos_library_helpers::load_function_with_name<SteamAPI_Init_t>(steam_dll_handle, function_name.c_str());
 
         // If the function pointer is null, log an error and return false.
         if (SteamAPI_Init_Fn == nullptr)
@@ -398,7 +398,7 @@ namespace pew::eos
     //       utilized to test the compatibility between native and managed 
     //       components of the plugin to guarantee their equivalency.
 #if _DEBUG
-    PEW_EOS_API_FUNC(EOS_Platform_Options) PEW_EOS_Get_CreateOptions()
+    EOS_UNITYPLUGIN_API_FUNC(EOS_Platform_Options) EOS_UNITYPLUGIN_Get_CreateOptions()
     {
         static const auto platform_config = Config::get<WindowsConfig>();
         static const auto product_config = Config::get<ProductConfig>();
@@ -411,7 +411,7 @@ namespace pew::eos
         return create_options;
     }
 
-    PEW_EOS_API_FUNC(EOS_InitializeOptions) PEW_EOS_Get_InitializeOptions()
+    EOS_UNITYPLUGIN_API_FUNC(EOS_InitializeOptions) EOS_UNITYPLUGIN_Get_InitializeOptions()
     {
         static const auto platform_config = Config::get<WindowsConfig>();
         static const auto product_config = Config::get<ProductConfig>();

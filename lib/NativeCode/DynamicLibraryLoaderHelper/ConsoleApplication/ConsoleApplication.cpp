@@ -25,10 +25,10 @@
 
 int main()
 {
-    pew::eos::logging::set_mirror_to_stdout(true);
-    pew::eos::UnityPluginLoad(nullptr);
+    eos::unityplugin::logging::set_mirror_to_stdout(true);
+    eos::unityplugin::UnityPluginLoad(nullptr);
 
-    auto eos_platform_interface = pew::eos::EOS_GetPlatformInterface();
+    auto eos_platform_interface = eos::unityplugin::EOS_GetPlatformInterface();
 
-    pew::eos::UnityPluginUnload();
+    eos::unityplugin::UnityPluginUnload();
 }

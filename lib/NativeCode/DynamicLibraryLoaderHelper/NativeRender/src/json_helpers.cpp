@@ -25,7 +25,7 @@
 #include <filesystem>
 #include "logging.h"
 
-namespace pew::eos::json_helpers
+namespace eos::unityplugin::json_helpers
 {
     double json_value_as_double(json_value_s* value, double default_value)
     {

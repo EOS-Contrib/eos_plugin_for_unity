@@ -24,7 +24,7 @@
 #include <filesystem>
 #include <string>
 
-namespace pew::eos::io_helpers
+namespace eos::unityplugin::io_helpers
 {
     TCHAR* get_path_to_module(HMODULE module)
     {
@@ -85,4 +85,4 @@ namespace pew::eos::io_helpers
 
         return filename;
     }
-} // namespace pew::eos::io_helpers
+} // namespace eos::unityplugin::io_helpers

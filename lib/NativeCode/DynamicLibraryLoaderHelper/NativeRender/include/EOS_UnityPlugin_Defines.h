@@ -1,5 +1,5 @@
-#ifndef PEW_EOS_DEFINES_H
-#define PEW_EOS_DEFINES_H
+#ifndef EOS_UNITYPLUGIN_DEFINES_H
+#define EOS_UNITYPLUGIN_DEFINES_H
 
 /*
  * Copyright (c) 2026 Epic Games Inc
@@ -24,26 +24,26 @@
  */
 #pragma once
 
-// Define PEW_EOS_EXPORT for exporting/importing symbols
+// Define EOS_UNITYPLUGIN_EXPORT for exporting/importing symbols
 #ifdef _WIN32
-// PEW_EOS_EXPORT is defined *only* in the pre-processing scripting directives
-// for GfxPluginNativeRender's build process. When PEW_EOS_EXPORT is defined,
-// using the PEW_EOS_API macro in class or struct definitions will affect the
+// EOS_UNITYPLUGIN_EXPORT is defined *only* in the pre-processing scripting directives
+// for GfxPluginNativeRender's build process. When EOS_UNITYPLUGIN_EXPORT is defined,
+// using the EOS_UNITYPLUGIN_API macro in class or struct definitions will affect the
 // export of those objects. However, when other projects reference any of the
-// files within this project - the PEW_EOS_EXPORT define will not be defined,
+// files within this project - the EOS_UNITYPLUGIN_EXPORT define will not be defined,
 // and (as is appropriate for the context in which another project is
 // referencing this one) the macro will specify that the struct or class should
 // be *imported*, not *exported*.
 // This is standard practice for C++ DLL projects.
-#ifdef PEW_EOS_EXPORT
+#ifdef EOS_UNITYPLUGIN_EXPORT
 // Specify export
-#define PEW_EOS_API __declspec(dllexport)
+#define EOS_UNITYPLUGIN_API __declspec(dllexport)
 #else
 // Specify import
-#define PEW_EOS_API __declspec(dllimport)
+#define EOS_UNITYPLUGIN_API __declspec(dllimport)
 #endif
 #else
-#define PEW_EOS_API // Empty for non-Windows platforms
+#define EOS_UNITYPLUGIN_API // Empty for non-Windows platforms
 #endif
 
 /**
@@ -52,6 +52,6 @@
  * \param return_value Syntax to affect the exposure of the method to callers
  * external to the DLL.
  */
-#define PEW_EOS_API_FUNC(return_value) extern "C" PEW_EOS_API return_value __stdcall
+#define EOS_UNITYPLUGIN_API_FUNC(return_value) extern "C" EOS_UNITYPLUGIN_API return_value __stdcall
 
 #endif

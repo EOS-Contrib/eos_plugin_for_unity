@@ -29,7 +29,7 @@
 
 #include "Serializable.hpp"
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     /**
      * \brief Extends EOS_Platform_ClientCredentials to include the encryption

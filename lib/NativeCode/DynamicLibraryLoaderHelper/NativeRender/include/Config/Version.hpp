@@ -28,7 +28,7 @@
 #include <sstream>
 #include <string>
 
-namespace pew::eos::config
+namespace eos::unityplugin::config
 {
     struct Version
     {

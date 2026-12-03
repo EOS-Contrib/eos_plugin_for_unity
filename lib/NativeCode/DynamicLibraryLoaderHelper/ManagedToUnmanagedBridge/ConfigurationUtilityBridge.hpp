@@ -34,9 +34,9 @@ using namespace System;
  */
 #using <ManagedPluginCode.dll>
 
-namespace pew::eos::tests {
+namespace eos::unityplugin::tests {
     using namespace Epic::OnlineServices::Platform;
-    using namespace PlayEveryWare::EpicOnlineServices::Utility;
+    using namespace Epic::OnlineServices::UnityPlugin::Utility;
 
     /**
      * \brief This ref class is used to call a function defined in managed code
