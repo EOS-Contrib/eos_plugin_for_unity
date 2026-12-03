@@ -355,7 +355,7 @@ For Unity 6, you must modify the build.gradle file located at:
                 jniLibs.srcDirs = ['libs']
             }
         }
-        namespace 'com.pew.eos_dependencies'
+        namespace 'com.epicgames.eos.unityplugin.eos_dependencies'
         compileSdkVersion 34
         buildToolsVersion '34.0.0'
         defaultConfig {
