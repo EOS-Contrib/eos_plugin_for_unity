@@ -1,6 +1,6 @@
 {
     "source_to_dest": [
-        {"src":"SDK/Source/Generated/Mac/*.cs", "dest": "com.playeveryware.eos/Runtime/EOS_SDK/Generated/Mac/"},
+        {"src":"SDK/Source/Generated/Mac/*.cs", "dest": "com.epicgames.eos.unityplugin/Runtime/EOS_SDK/Generated/Mac/"},
         
         {"src": "SDK/Bin/libEOSSDK-Mac-Shipping.dylib", "dest": "Assets/Plugins/macOS/"},
 

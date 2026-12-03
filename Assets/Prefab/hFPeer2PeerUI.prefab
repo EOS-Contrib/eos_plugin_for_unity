@@ -431,7 +431,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 5923979916340501358}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: SetIdOnClick
         m_Mode: 1
         m_Arguments:
@@ -597,7 +597,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 5923979916340501358}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: SetPacketSize
         m_Mode: 0
         m_Arguments:
@@ -1552,7 +1552,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 5923979916340501358}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: ToggleHighFrequencySending
         m_Mode: 1
         m_Arguments:
@@ -1779,7 +1779,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 5923979916340501358}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIHighFrequencyPeer2PeerMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: SetRefreshRate
         m_Mode: 0
         m_Arguments:

@@ -1,6 +1,6 @@
 {
     "source_to_dest": [
-        {"src":"SDK/Source/Generated/Linux/*.cs", "dest": "com.playeveryware.eos/Runtime/EOS_SDK/Generated/Linux/"},
+        {"src":"SDK/Source/Generated/Linux/*.cs", "dest": "com.epicgames.eos.unityplugin/Runtime/EOS_SDK/Generated/Linux/"},
                 
         {"src": "SDK/Bin/libEOSSDK-Linux-Shipping.so", "dest": "Assets/Plugins/Linux/"},
 

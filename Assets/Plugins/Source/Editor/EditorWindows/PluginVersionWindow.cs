@@ -72,7 +72,7 @@ namespace Epic.OnlineServices.UnityPlugin.Editor.Windows
 
         private static string GetPackageName()
         {
-            return "com.playeveryware.eos";
+            return "com.epicgames.eos.unityplugin";
         }
 
         private void ConfigureEOSPluginVersionFieldFromPath(string pathToJSONPackage)

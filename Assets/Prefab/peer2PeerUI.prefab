@@ -445,7 +445,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 7443171737537963588}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIPeer2PeerMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: SetIdOnClick
         m_Mode: 1
         m_Arguments:

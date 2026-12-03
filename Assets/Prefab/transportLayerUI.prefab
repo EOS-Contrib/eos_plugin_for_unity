@@ -428,7 +428,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1081458857584708936}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: ReleaseControlOnClick
         m_Mode: 1
         m_Arguments:
@@ -1133,7 +1133,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1081458857584708936}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: TakeControlOnClick
         m_Mode: 1
         m_Arguments:
@@ -1260,7 +1260,7 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 1081458857584708936}
           m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.Network.UIP2PTransportMenu,
-            com.playeveryware.eos.samples
+            com.epicgames.eos.unityplugin.samples
           m_MethodName: OnPointerClick
           m_Mode: 0
           m_Arguments:

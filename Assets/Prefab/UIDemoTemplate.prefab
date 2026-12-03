@@ -3986,7 +3986,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2777642506187137562}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UISideBarMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnExitButtonClick
         m_Mode: 1
         m_Arguments:
@@ -5540,7 +5540,7 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 8579905889523644090}
           m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLogLevelMenuItem,
-            com.playeveryware.eos.samples
+            com.epicgames.eos.unityplugin.samples
           m_MethodName: OnSelect
           m_Mode: 1
           m_Arguments:
@@ -5557,7 +5557,7 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 8579905889523644090}
           m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIDebugLogLevelMenuItem,
-            com.playeveryware.eos.samples
+            com.epicgames.eos.unityplugin.samples
           m_MethodName: OnPointerDown
           m_Mode: 1
           m_Arguments:
@@ -6037,7 +6037,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2024807797137827538}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILoginMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnConnectLogoutRetryClicked
         m_Mode: 1
         m_Arguments:

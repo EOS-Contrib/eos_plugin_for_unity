@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "com.playeveryware.eos": {
-      "version": "file:../com.playeveryware.eos",
+    "com.epicgames.eos.unityplugin": {
+      "version": "file:../com.epicgames.eos.unityplugin",
       "depth": 0,
       "source": "local",
       "dependencies": {

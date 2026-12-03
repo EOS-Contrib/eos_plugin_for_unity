@@ -1,0 +1,27 @@
+{
+    "name": "com.epicgames.eos.unityplugin.samples.postprocessing",
+    "rootNamespace": "",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!EOS_DISABLE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.postprocessing",
+            "expression": "",
+            "define": "COM_UNITY_MODULE_POSTPROCESSING"
+        },
+        {
+            "name": "com.unity.shadergraph",
+            "expression": "",
+            "define": "COM_UNITY_MODULE_SHADERGRAPH"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -50,167 +50,167 @@
     <Compile Include="..\..\..\..\Assets\Plugins\Windows\Core\WindowsPlatformSpecifics.cs">
       <Link>Assets\Plugins\Windows\Core\WindowsPlatformSpecifics.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Extensions\FileInfoExtensions.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\Extensions\FileInfoExtensions.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Extensions\FileInfoExtensions.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\Extensions\FileInfoExtensions.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Extensions\ListExtensions.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\Extensions\ListExtensions.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Extensions\ListExtensions.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\Extensions\ListExtensions.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Utility\EnumUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Utility\EnumUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Utility\EnumUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Utility\EnumUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Utility\HashUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Utility\HashUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Utility\HashUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Utility\HashUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Extensions\StringExtensions.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\Extensions\StringExtensions.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Extensions\StringExtensions.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\Extensions\StringExtensions.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Named.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\Named.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Named.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\Named.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\SetOfNamed.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\SetOfNamed.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\SetOfNamed.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\SetOfNamed.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Utility\VersionUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\VersionUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Utility\VersionUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\VersionUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\ValueChangedEventArgs.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\ValueChangedEventArgs.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\ValueChangedEventArgs.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\ValueChangedEventArgs.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Common\Wrapped.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Common\Wrapped.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Common\Wrapped.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Common\Wrapped.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\ButtonFieldAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\ButtonFieldAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ButtonFieldAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ButtonFieldAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\ConfigFieldAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\ConfigFieldAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ConfigFieldAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ConfigFieldAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\ConfigFieldType.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\ConfigFieldType.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ConfigFieldType.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ConfigFieldType.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\ConfigGroupAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\ConfigGroupAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ConfigGroupAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ConfigGroupAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\DirectoryPathFieldAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\DirectoryPathFieldAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\DirectoryPathFieldAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\DirectoryPathFieldAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\ExpandFieldAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\ExpandFieldAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ExpandFieldAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\ExpandFieldAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\FieldValidator.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\FieldValidator.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\FieldValidator.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\FieldValidator.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\FieldValidatorAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\FieldValidatorAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\FieldValidatorAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\FieldValidatorAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\FilePathFieldAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\FilePathFieldAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\FilePathFieldAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\FilePathFieldAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\GUIDFieldValidatorAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\GUIDFieldValidatorAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\GUIDFieldValidatorAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\GUIDFieldValidatorAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\NonEmptyStringFieldValidatorAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\NonEmptyStringFieldValidatorAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\NonEmptyStringFieldValidatorAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\NonEmptyStringFieldValidatorAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\PlatformDependentConfigFieldAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\PlatformDependentConfigFieldAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\PlatformDependentConfigFieldAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\PlatformDependentConfigFieldAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Attributes\SandboxIDFieldValidatorAttribute.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Attributes\SandboxIDFieldValidatorAttribute.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\SandboxIDFieldValidatorAttribute.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Attributes\SandboxIDFieldValidatorAttribute.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Config.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Config.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Config.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Config.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\Deployment.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\Deployment.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\Deployment.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\Deployment.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\EOSConfig.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\EOSConfig.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\EOSConfig.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\EOSConfig.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\JsonConverter\GuidConverter.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\JsonConverter\GuidConverter.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\JsonConverter\GuidConverter.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\JsonConverter\GuidConverter.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\JsonConverter\ListOfStringsToEnumConverters.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\JsonConverter\ListOfStringsToEnumConverters.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\JsonConverter\ListOfStringsToEnumConverters.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\JsonConverter\ListOfStringsToEnumConverters.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\JsonConverter\StringToTypeConverter.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\JsonConverter\StringToTypeConverter.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\JsonConverter\StringToTypeConverter.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\JsonConverter\StringToTypeConverter.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\LogLevelConfig.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\LogLevelConfig.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\LogLevelConfig.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\LogLevelConfig.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\PlatformConfig.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\PlatformConfig.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\PlatformConfig.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\PlatformConfig.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\ProductConfig.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\ProductConfig.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\ProductConfig.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\ProductConfig.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\ProductionEnvironments.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\ProductionEnvironments.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\ProductionEnvironments.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\ProductionEnvironments.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\RuntimeConfig.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\RuntimeConfig.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\RuntimeConfig.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\RuntimeConfig.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Config\SandboxId.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Config\SandboxId.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Config\SandboxId.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Config\SandboxId.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\EOSClientCredentials.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\EOSClientCredentials.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\EOSClientCredentials.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\EOSClientCredentials.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\EventHandlers.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\EventHandlers.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\EventHandlers.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\EventHandlers.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\Extensions\AuthScopeFlagsExtensions.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\Extensions\AuthScopeFlagsExtensions.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\Extensions\AuthScopeFlagsExtensions.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\Extensions\AuthScopeFlagsExtensions.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\Extensions\IntegratedPlatformManagementFlagsExtensions.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\Extensions\IntegratedPlatformManagementFlagsExtensions.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\Extensions\IntegratedPlatformManagementFlagsExtensions.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\Extensions\IntegratedPlatformManagementFlagsExtensions.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\Extensions\PlatformFlagsExtensions.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\Extensions\PlatformFlagsExtensions.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\Extensions\PlatformFlagsExtensions.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\Extensions\PlatformFlagsExtensions.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\FileRequestTransferWrapper.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\FileRequestTransferWrapper.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\FileRequestTransferWrapper.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\FileRequestTransferWrapper.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\IFileTransferRequest.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\IFileTransferRequest.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\IFileTransferRequest.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\IFileTransferRequest.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\PlayerDataStorageFileTransferRequestWrapper.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\PlayerDataStorageFileTransferRequestWrapper.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\PlayerDataStorageFileTransferRequestWrapper.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\PlayerDataStorageFileTransferRequestWrapper.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\TitleStorageFileTransferRequestWrapper.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\TitleStorageFileTransferRequestWrapper.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\TitleStorageFileTransferRequestWrapper.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\TitleStorageFileTransferRequestWrapper.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\WrappedInitializeThreadAffinity.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\WrappedInitializeThreadAffinity.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\WrappedInitializeThreadAffinity.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\WrappedInitializeThreadAffinity.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\WrappedPlatformFlags.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\EOS_SDK_Additions\WrappedPlatformFlags.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\WrappedPlatformFlags.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\EOS_SDK_Additions\WrappedPlatformFlags.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\IPlatformSpecifics.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\IPlatformSpecifics.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\IPlatformSpecifics.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\IPlatformSpecifics.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\PlatformManager.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\PlatformManager.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\PlatformManager.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\PlatformManager.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\PlatformSpecifics.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\PlatformSpecifics.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\PlatformSpecifics.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\PlatformSpecifics.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Utility\ConfigurationUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Utility\ConfigurationUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Utility\ConfigurationUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Utility\ConfigurationUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Utility\FileSystemUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Utility\FileSystemUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Utility\FileSystemUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Utility\FileSystemUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Utility\JsonUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Utility\JsonUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Utility\JsonUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Utility\JsonUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\Core\Utility\LogLevelUtility.cs">
-      <Link>com.playeveryware.eos\Runtime\Core\Utility\LogLevelUtility.cs</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\Core\Utility\LogLevelUtility.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\Core\Utility\LogLevelUtility.cs</Link>
     </Compile>
-    <Compile Include="..\..\..\..\com.playeveryware.eos\Runtime\EOS_SDK\**\*.cs">
-      <Link>com.playeveryware.eos\Runtime\EOS_SDK\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    <Compile Include="..\..\..\..\com.epicgames.eos.unityplugin\Runtime\EOS_SDK\**\*.cs">
+      <Link>com.epicgames.eos.unityplugin\Runtime\EOS_SDK\%(RecursiveDir)%(Filename)%(Extension)</Link>
     </Compile>
     <Compile Include="Application.cs" />
     <Compile Include="Debug.cs" />

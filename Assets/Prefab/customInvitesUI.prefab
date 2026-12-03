@@ -1418,7 +1418,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 7947884240684476856}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UICustomInvitesMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: SetPayloadOnClick
         m_Mode: 1
         m_Arguments:
@@ -2490,7 +2490,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 7947884240684476856}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UICustomInvitesMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: DisableRequestToJoinOnClick
         m_Mode: 1
         m_Arguments:

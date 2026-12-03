@@ -2600,7 +2600,7 @@ PrefabInstance:
     - target: {fileID: 501241579917481000, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: EventToUpdateState.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.UITitleStorageMenu, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UITitleStorageMenu, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 501241579917481000, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
@@ -2695,7 +2695,7 @@ PrefabInstance:
     - target: {fileID: 1705523834735754496, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: EventToUpdateState.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.UIConsoleInputField, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIConsoleInputField, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 1705523834735754496, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
@@ -2785,12 +2785,12 @@ PrefabInstance:
     - target: {fileID: 2460614500311340868, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: m_OnDidEndEdit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 2460614500311340868, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 2460614500311340868, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
@@ -2915,12 +2915,12 @@ PrefabInstance:
     - target: {fileID: 6461247678442183741, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: m_OnDidEndEdit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 6461247678442183741, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.SelectableStateHandler, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 6461247678442183741, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
@@ -3050,7 +3050,7 @@ PrefabInstance:
     - target: {fileID: 7983512719310635204, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}
       propertyPath: EventToUpdateState.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Epic.OnlineServices.UnityPlugin.Samples.UIConsoleInputField, com.playeveryware.eos.samples
+      value: Epic.OnlineServices.UnityPlugin.Samples.UIConsoleInputField, com.epicgames.eos.unityplugin.samples
       objectReference: {fileID: 0}
     - target: {fileID: 7983512719310635204, guid: 8bbd61ca6afadd4489977f4a880223ba,
         type: 3}

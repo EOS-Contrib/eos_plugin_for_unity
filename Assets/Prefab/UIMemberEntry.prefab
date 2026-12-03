@@ -400,7 +400,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 8966261389308912877}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMemberEntry,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: MemberEntryEnablePressToTalkToggleOnClick
         m_Mode: 1
         m_Arguments:
@@ -1450,7 +1450,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 8966261389308912877}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIMemberEntry,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: ChangePTTKeyButtonOnClick
         m_Mode: 1
         m_Arguments:

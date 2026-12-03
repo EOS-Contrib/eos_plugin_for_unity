@@ -124,7 +124,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 8145197864418499517}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIStoreMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnQueryOwnershipClick
         m_Mode: 1
         m_Arguments:
@@ -1627,7 +1627,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 8145197864418499517}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIStoreMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnQueryEntitlementsClick
         m_Mode: 1
         m_Arguments:
@@ -1998,7 +1998,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 8145197864418499517}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UIStoreMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: OnRedeemAllPendingClick
         m_Mode: 1
         m_Arguments:

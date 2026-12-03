@@ -404,7 +404,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 173140951}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Tests.AuthenticationExpirationTestManager,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: StartConnectTest
         m_Mode: 1
         m_Arguments:
@@ -2028,7 +2028,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 173140951}
-        m_TargetAssemblyTypeName: AuthenticationExpirationTestManager, com.playeveryware.eos.samples
+        m_TargetAssemblyTypeName: AuthenticationExpirationTestManager, com.epicgames.eos.unityplugin.samples
         m_MethodName: SetAuthenticationProviderAndLogin
         m_Mode: 0
         m_Arguments:

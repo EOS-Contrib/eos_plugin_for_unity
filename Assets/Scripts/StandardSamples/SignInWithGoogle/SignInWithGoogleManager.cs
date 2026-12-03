@@ -38,7 +38,7 @@ namespace Epic.OnlineServices.UnityPlugin.Samples
                 return;
             }
 
-            using AndroidJavaClass loginClass = new AndroidJavaClass("com.playeveryware.googlelogin.login");
+            using AndroidJavaClass loginClass = new AndroidJavaClass("com.epicgames.eos.unityplugin.googlelogin.login");
             if (loginClass == null)
             {
                 Debug.LogError("Java Login Class is null!");
@@ -76,7 +76,7 @@ namespace Epic.OnlineServices.UnityPlugin.Samples
 
             /// <summary>
             /// Succeeding Callback of GetCredentialAsync  
-            /// GetCredentialAsync is called in com.playeveryware.googlelogin.login.SignInWithGoogle)
+            /// GetCredentialAsync is called in com.epicgames.eos.unityplugin.googlelogin.login.SignInWithGoogle)
             /// </summary>
             /// <param name="credentialResponseResult"></param>
             public void onResult(AndroidJavaObject credentialResponseResult)
@@ -90,7 +90,7 @@ namespace Epic.OnlineServices.UnityPlugin.Samples
 
             /// <summary>
             /// Failing Callback of GetCredentialAsync  
-            /// GetCredentialAsync is called in com.playeveryware.googlelogin.login.SignInWithGoogle)
+            /// GetCredentialAsync is called in com.epicgames.eos.unityplugin.googlelogin.login.SignInWithGoogle)
             /// </summary>
             /// <param name="credentialException"></param>
             public void onError(AndroidJavaObject credentialException)

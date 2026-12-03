@@ -1,6 +1,6 @@
 <linker>
 <assembly fullname="Newtonsoft.Json" preserve="all" />
-<assembly fullname="com.playeveryware.eos.core">
+<assembly fullname="com.epicgames.eos.unityplugin.core">
     <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToPlatformFlags" preserve="all"/>
     <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToAuthScopeFlags" preserve="all"/>
     <type fullname="Epic.OnlineServices.UnityPlugin.ListOfStringsToIntegratedPlatformManagementFlags" preserve="all"/>

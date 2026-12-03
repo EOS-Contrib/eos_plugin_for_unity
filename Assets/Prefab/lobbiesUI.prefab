@@ -13184,7 +13184,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 126780952}
         m_TargetAssemblyTypeName: Epic.OnlineServices.UnityPlugin.Samples.UILobbiesMenu,
-          com.playeveryware.eos.samples
+          com.epicgames.eos.unityplugin.samples
         m_MethodName: ToggleDeafenSelf
         m_Mode: 1
         m_Arguments:

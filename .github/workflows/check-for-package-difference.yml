@@ -23,7 +23,7 @@ on:
       package-location:
         description: 'File path to the package.json file to check. Includes the name of the file.'
         required: false
-        default: 'com.playeveryware.eos/package.json'
+        default: 'com.epicgames.eos.unityplugin/package.json'
         type: string
 
 env:
@@ -44,7 +44,7 @@ jobs:
             const response = await github.rest.repos.getContent({
              owner: context.repo.owner,
              repo: context.repo.repo,
-             path: 'com.playeveryware.eos/package.json',
+             path: 'com.epicgames.eos.unityplugin/package.json',
              ref: '${{ env.NEW_BRANCH_NAME }}'
             });
 
@@ -59,7 +59,7 @@ jobs:
             const response = await github.rest.repos.getContent({
              owner: context.repo.owner,
              repo: context.repo.repo,
-             path: 'com.playeveryware.eos/package.json',
+             path: 'com.epicgames.eos.unityplugin/package.json',
              ref: '${{ env.OLD_BRANCH_NAME }}'
             });
 

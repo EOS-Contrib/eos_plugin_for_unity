@@ -21,7 +21,7 @@
  */
 
 // TODO: This class only serves to remove a warning.
-//       It may be removed if when more files are added to the com.playeveryware.eos assembly.
+//       It may be removed if when more files are added to the com.epicgames.eos.unityplugin assembly.
 namespace Epic.OnlineServices.UnityPlugin
 {
 
