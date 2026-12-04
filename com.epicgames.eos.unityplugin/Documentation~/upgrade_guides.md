@@ -4,17 +4,36 @@ In 7.0.0 the plugin's package, assembly and namespace names changed from `com.pl
 to `com.epicgames.eos.unityplugin` / `Epic.OnlineServices.UnityPlugin.*`. Follow these steps to update a project
 that uses an earlier version of the plugin.
 
-The rename is find-and-replace only. You don't need to rename any files.
+The rename is find-and-replace; renaming files is optional.
 
 **Before you start:** back up the project or commit it to source control.
 
-## Step 1: Replace the package in the Package Manager (required)
+## Step 1: Replace the package (required)
 
 Because the package name changed, the Package Manager can't update the old package to 7.0.0: it treats
-the new one as a different package. Replace it instead:
+the new one as a different package. Replace it instead.
+
+### If you installed from disk
+
+Reuse the old package folder (or, if you'd rather not, follow the steps under **Otherwise** below):
+
+1. Close Unity.
+2. Delete the contents of the old package folder (the folder that contains its `package.json`).
+3. Extract the 7.0.0 package into that same folder.
+4. Continue to Step 2. It renames the package key in `Packages/manifest.json`, so the manifest keeps
+   pointing to the same folder under the new package name.
+
+> [!IMPORTANT]
+> If the folder's path contains `com.playeveryware.eos`, Step 2 also changes that path in
+> `Packages/manifest.json`. Either rename the folder to match the new path, or change the path in the manifest back.
+>
+> If the package folder is inside your project, we recommend excluding it from the Step 2 search, so
+> the files of the 7.0.0 package itself stay unchanged.
+
+### Otherwise
 
 1. Open **Window > Package Manager**, select the old package (**Epic Online Services Plugin for Unity**,
-   6.x) and select **Remove**. Until the new package is installed, the Unity console shows compile errors.
+   6.x) and select **Remove**. The Unity console shows compile errors until the new package is installed.
    That's expected.
 2. Add the 7.0.0 package the same way you installed the old one:
    - Tarball: **+ > Add package from tarball…** and select `com.epicgames.eos.unityplugin-7.0.0.tgz`.
@@ -25,42 +44,26 @@ the new one as a different package. Replace it instead:
 
 > [!NOTE]
 > Remove the old package before you add the new one. While both are installed, Unity shows errors about
-> duplicate GUIDs or plugins.
->
-> If you install from disk and added the 7.0.0 package while the old one was still installed, Unity may
-> have changed files in the 7.0.0 package folder. After you remove the old package, extract the 7.0.0
-> package into that folder again before you next open the project.
+> duplicate GUIDs. For a package added from disk, Unity also changes the `.meta` files in the 7.0.0
+> package folder, which breaks references. If that happened, close Unity, delete the folder's contents
+> and extract the 7.0.0 package into it again.
 
-### Installed from disk: the simplest way
+## Step 2: Replace these strings (required)
 
-Instead of the steps above, you can reuse the old package folder:
-
-1. Close Unity.
-2. Delete the contents of the old package folder (the folder that contains its `package.json`).
-3. Extract the 7.0.0 package into that same folder.
-4. Do Step 2. It also renames the package key in `Packages/manifest.json`, so the manifest keeps
-   pointing to the same folder under the new package name.
-
-> [!IMPORTANT]
-> If the folder's path contains `com.playeveryware.eos` (for example `…/com.playeveryware.eos/`), Step 2
-> also changes that path in `Packages/manifest.json`. Rename the folder to match, or change the path
-> back after Step 2.
-
-## Step 2: Replace these strings, in this order (required)
-
-Search **all text files** under `Assets/`, `Packages/` and `ProjectSettings/` (`.cs`, `.asmdef`,
-`.asmref`, `.unity`, `.prefab`, `.asset`, `.xml`, `.json`, `.java`, and your own build scripts).
-Use **case-sensitive** search and do the rows **in order**: earlier rows contain the text of later rows.
+Search all text files under `Assets/`, `Packages/` and `ProjectSettings/` (`.cs`, `.asmdef`,
+`.asmref`, `.unity`, `.prefab`, `.asset`, `.xml`, `.json`, `.java`, and your own build scripts)
+with any tool that can search and replace across files, such as VS Code. The search must be **case-sensitive**.
 
 | # | Replace | With | What it fixes |
 |---|---|---|---|
-| 1 | `com.playeveryware.eos` | `com.epicgames.eos.unityplugin` | asmdef/asmref references by name (`.core`, `-Editor`, `.samples*`, `.tests*`); `InternalsVisibleTo`; UnityEvent assembly names in scenes and prefabs; `link.xml` assemblies; package names in your own scripts |
-| 2 | `PlayEveryWare.EpicOnlineServices` | `Epic.OnlineServices.UnityPlugin` | `namespace` / `using` / fully qualified names; UnityEvent targets; `link.xml` types; type names in strings |
+| 1 | `com.playeveryware.eos` | `com.epicgames.eos.unityplugin` | Package and assembly names, such as `com.playeveryware.eos.core` in `.asmdef` and `.asmref` references, scenes, prefabs and `link.xml` |
+| 2 | `PlayEveryWare.EpicOnlineServices` | `Epic.OnlineServices.UnityPlugin` | Namespaces, `using` lines, fully qualified type names |
 | 3 | `PlayEveryWare.Common` | `Epic.OnlineServices.UnityPlugin.Common` | Same as #2, for the `Common` namespace |
 
 ### If you imported the samples
 
-Also replace these, after the rows above:
+If you haven't modified the samples, remove them and import them again from 7.0.0. Otherwise, also replace
+these:
 
 | # | Replace | With | What it fixes |
 |---|---|---|---|
@@ -76,10 +79,10 @@ Also replace these, after the rows above:
 1. Open the project and let Unity resolve the packages.
 2. Check that:
    - the Unity console shows no compile errors
-   - a search for `playeveryware` (case-insensitive, including `.unity`, `.prefab` and `.asset` files)
-     only finds cosmetic leftovers, such as sample readme titles and asmdef file names
+   - a case-insensitive search for `playeveryware` only finds cosmetic leftovers, such as sample readme titles
+     and asmdef file names (see Optional below)
    - `Packages/manifest.json` lists `com.epicgames.eos.unityplugin` and no `com.playeveryware.eos`
-3. Test your application.
+3. Test your application to confirm it works as expected.
 
 ## Optional (no functional impact)
 
