@@ -32,9 +32,9 @@ Reuse the old package folder (or, if you'd rather not, follow the steps under **
 
 ### Otherwise
 
-1. Open **Window > Package Manager**, select the old package (**Epic Online Services Plugin for Unity**,
-   6.x) and select **Remove**. The Unity console shows compile errors until the new package is installed.
-   That's expected.
+1. Open **Window > Package Manager**, select the old package (**Epic Online Services Plugin for Unity**)
+   and select **Remove**. The Unity console now shows compile errors, and they stay after you add the
+   7.0.0 package. That's expected: Step 2 fixes them.
 2. Add the 7.0.0 package the same way you installed the old one:
    - Tarball: **+ > Add package from tarball…** and select `com.epicgames.eos.unityplugin-7.0.0.tgz`.
    - Git URL: **+ > Add package from git URL…** with the 7.0.0 tag, for example
@@ -57,7 +57,7 @@ with any tool that can search and replace across files, such as VS Code. The sea
 | # | Replace | With | What it fixes |
 |---|---|---|---|
 | 1 | `com.playeveryware.eos` | `com.epicgames.eos.unityplugin` | Package and assembly names, such as `com.playeveryware.eos.core` in `.asmdef` and `.asmref` references, scenes, prefabs and `link.xml` |
-| 2 | `PlayEveryWare.EpicOnlineServices` | `Epic.OnlineServices.UnityPlugin` | Namespaces, `using` lines, fully qualified type names |
+| 2 | `PlayEveryWare.EpicOnlineServices` | `Epic.OnlineServices.UnityPlugin` | Namespaces, `using` lines, fully qualified type names, including UnityEvent targets in scenes and prefabs |
 | 3 | `PlayEveryWare.Common` | `Epic.OnlineServices.UnityPlugin.Common` | Same as #2, for the `Common` namespace |
 
 ### If you imported the samples
@@ -80,7 +80,7 @@ these:
 2. Check that:
    - the Unity console shows no compile errors
    - a case-insensitive search for `playeveryware` only finds cosmetic leftovers, such as sample readme titles
-     and asmdef file names (see Optional below)
+     and asmdef file names (see Optional below), and the files of a package folder you excluded in Step 1
    - `Packages/manifest.json` lists `com.epicgames.eos.unityplugin` and no `com.playeveryware.eos`
 3. Test your application to confirm it works as expected.
 
