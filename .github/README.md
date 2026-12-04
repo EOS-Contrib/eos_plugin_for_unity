@@ -21,6 +21,74 @@ See [this](/com.epicgames.eos.unityplugin/Documentation~/plugin_advantages.md) f
 > [!NOTE]
 > If you are **not** interested in the _development_ of the EOS Plugin for Unity project (and instead just want to get to using it) you can follow our guide on [Importing the Plugin Package](#importing-the-plugin-package) to start using the most recently released version of the EOS Plugin for Unity.
 
+# Migrating a project to 7.0.0
+
+In 7.0.0 the plugin's package, assembly and namespace names changed from `com.playeveryware.eos` / `PlayEveryWare.*`
+to `com.epicgames.eos.unityplugin` / `Epic.OnlineServices.UnityPlugin.*`. Follow these steps to update a project
+that uses an earlier version of the plugin.
+
+The rename is find-and-replace only. You don't need to rename any files.
+
+**Before you start:** close Unity, and back up the project or commit it to source control.
+
+## Step 1: Point the manifest at the 7.0.0 packages (required)
+
+Use either of these ways:
+
+- **Edit `Packages/manifest.json`:** change the value (the package source) of the old package to the
+  7.0.0 package. The key is renamed by the replacements in Step 2.
+
+  | Old value | New value |
+  |---|---|
+  | `"file:…/com.playeveryware.eos-6.x.x.tgz"` or a git URL with `#6.x` tag | `"file:…/com.epicgames.eos.unityplugin-7.0.0.tgz"` or the git URL with the 7.0.0 tag |
+
+- **Use the Package Manager:** add the 7.0.0 package (**+ > Add package from tarball…** or **Add package
+  from git URL…**). Because the package name changed, it's added next to the old one instead of
+  replacing it. Then close Unity and delete the old `com.playeveryware.eos` line from
+  `Packages/manifest.json`.
+
+  > [!NOTE]
+  > While both packages are installed, Unity may show errors about duplicate GUIDs or plugins.
+  > They go away once the old package is removed from the manifest.
+
+In both cases, also delete `Packages/packages-lock.json`. Unity recreates it the next time it opens.
+
+## Step 2: Replace these strings, in this order (required)
+
+Search **all text files** under `Assets/`, `Packages/` and `ProjectSettings/` (`.cs`, `.asmdef`,
+`.asmref`, `.unity`, `.prefab`, `.asset`, `.xml`, `.json`, `.java`, and your own build scripts).
+Use **case-sensitive** search and do the rows **in order**: earlier rows contain the text of later rows.
+
+| # | Replace | With | What it fixes |
+|---|---|---|---|
+| 1 | `com.playeveryware.eos` | `com.epicgames.eos.unityplugin` | Manifest key; asmdef/asmref references by name (`.core`, `-Editor`, `.samples*`, `.tests*`); `InternalsVisibleTo`; UnityEvent assembly names in scenes and prefabs; `link.xml` assemblies; package names in your own scripts |
+| 2 | `com.playeveryware.googlelogin` | `com.epicgames.eos.unityplugin.googlelogin` | Google sign-in sample: `package` line in `login.java` and the `AndroidJavaClass` name |
+| 3 | `PlayEveryWare.EpicOnlineServices` | `Epic.OnlineServices.UnityPlugin` | `namespace` / `using` / fully qualified names; UnityEvent targets; `link.xml` types; type names in strings |
+| 4 | `PlayEveryWare.Common` | `Epic.OnlineServices.UnityPlugin.Common` | Same as #3, for the `Common` namespace |
+| 5a | `EpicOnlineServices.` | `Epic.OnlineServices.UnityPlugin.` | Short forms left after #3, such as `using EpicOnlineServices.Utility;` and `EpicOnlineServices.Config` |
+| 5b | `EpicOnlineServices;` | `Epic.OnlineServices.UnityPlugin;` | The short form `using EpicOnlineServices;` |
+
+> [!NOTE]
+> Rows 5a and 5b must come after row 3. Before it, they would also match the end of
+> `PlayEveryWare.EpicOnlineServices`. If your editor has **Match whole word**, turn it on for 5a and 5b.
+
+## Step 3: Open Unity and check
+
+1. Open the project and let Unity resolve the packages.
+2. Check that:
+   - the Unity console shows no compile errors
+   - a search for `playeveryware` (case-insensitive, including `.unity`, `.prefab` and `.asset` files)
+     only finds cosmetic leftovers, such as sample readme titles and asmdef file names
+   - a search for `EpicOnlineServices.` and `EpicOnlineServices;` finds nothing
+3. Test your application.
+
+## Optional (no functional impact)
+
+| What | Old | New |
+|---|---|---|
+| Asmdef file names | `com.playeveryware.eos.samples*.asmdef` | `com.epicgames.eos.unityplugin.samples*.asmdef` (keep the `.meta`) |
+
+
 # Getting Started
 
 ## Prerequisites
