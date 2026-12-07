@@ -1,4 +1,4 @@
-# Migrating a project to 7.0.0
+# Migrating a project to 7.0.0+
 
 In 7.0.0 the plugin's package, assembly and namespace names changed from `com.playeveryware.eos` / `PlayEveryWare.*`
 to `com.epicgames.eos.unityplugin` / `Epic.OnlineServices.UnityPlugin.*`. Follow these steps to update a project
@@ -13,24 +13,6 @@ The rename is find-and-replace; renaming files is optional.
 Because the package name changed, the Package Manager can't update the old package to 7.0.0: it treats
 the new one as a different package. Replace it instead.
 
-### If you installed from disk
-
-Reuse the old package folder (or, if you'd rather not, follow the steps under **Otherwise** below):
-
-1. Close Unity.
-2. Delete the contents of the old package folder (the folder that contains its `package.json`).
-3. Extract the 7.0.0 package into that same folder.
-4. Continue to Step 2. It renames the package key in `Packages/manifest.json`, so the manifest keeps
-   pointing to the same folder under the new package name.
-
-> [!IMPORTANT]
-> If the folder's path contains `com.playeveryware.eos`, Step 2 also changes that path in
-> `Packages/manifest.json`. Either rename the folder to match the new path, or change the path in the manifest back.
->
-> If the package folder is inside your project, we recommend excluding it from the Step 2 search, so
-> the files of the 7.0.0 package itself stay unchanged.
-
-### Otherwise
 
 1. Open **Window > Package Manager**, select the old package (**Epic Online Services Plugin for Unity**)
    and select **Remove**. The Unity console now shows compile errors, and they stay after you add the
@@ -43,8 +25,8 @@ Reuse the old package folder (or, if you'd rather not, follow the steps under **
 3. Close Unity before Step 2.
 
 > [!NOTE]
-> Remove the old package before you add the new one. While both are installed, Unity shows errors about
-> duplicate GUIDs. For a package added from disk, Unity also changes the `.meta` files in the 7.0.0
+> Removing the old package before you add the new one is important. While both are installed, Unity shows errors
+> about duplicate GUIDs. For a package added from disk, Unity also changes the `.meta` files in the 7.0.0
 > package folder, which breaks references. If that happened, close Unity, delete the folder's contents
 > and extract the 7.0.0 package into it again.
 
@@ -67,8 +49,8 @@ these:
 
 | # | Replace | With | What it fixes |
 |---|---|---|---|
-| 4 | `com.playeveryware.googlelogin` | `com.epicgames.eos.unityplugin.googlelogin` | Google sign-in sample: `package` line in `login.java` and the `AndroidJavaClass` name |
-| 5 | `using EpicOnlineServices` | `using Epic.OnlineServices.UnityPlugin` | Short `using` forms in the samples, such as `using EpicOnlineServices;` |
+| 1 | `com.playeveryware.googlelogin` | `com.epicgames.eos.unityplugin.googlelogin` | Google sign-in sample: `package` line in `login.java` and the `AndroidJavaClass` name |
+| 2 | `using EpicOnlineServices` | `using Epic.OnlineServices.UnityPlugin` | Short `using` forms in the samples, such as `using EpicOnlineServices;` |
 
 > [!NOTE]
 > If your own code also uses other short forms, such as `EpicOnlineServices.Config`, the compiler
@@ -81,7 +63,7 @@ these:
    - the Unity console shows no compile errors
    - a case-insensitive search for `playeveryware` only finds cosmetic leftovers, such as sample readme titles
      and asmdef file names (see Optional below), and the files of a package folder you excluded in Step 1
-   - `Packages/manifest.json` lists `com.epicgames.eos.unityplugin` and no `com.playeveryware.eos`
+   - `Packages/manifest.json` lists `com.epicgames.eos.unityplugin` and not `com.playeveryware.eos`
 3. Test your application to confirm it works as expected.
 
 ## Optional (no functional impact)
