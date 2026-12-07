@@ -22,7 +22,7 @@ See [this](./Documentation~/plugin_advantages.md) for a more complete overview o
 > If you are **not** interested in the _development_ of the EOS Plugin for Unity project (and instead just want to get to using it) you can follow our guide on [Importing the Plugin Package](#importing-the-plugin-package) to start using the most recently released version of the EOS Plugin for Unity.
 
 > [!WARNING]
-> Version 7.0.0 renames the plugin's package, assemblies and namespaces, from `com.playeveryware.eos` / `PlayEveryWare.*` to `com.epicgames.eos.unityplugin` / `Epic.OnlineServices.UnityPlugin.*`. If you're updating a project that uses an earlier version, follow the [upgrade guide](./Documentation~/upgrade_guides.md).
+> Version 7.0.0 renames the plugin's package, assemblies and namespaces, from `com.playeveryware.eos` / `PlayEveryWare.*` to `com.epicgames.eos.unityplugin` / `Epic.OnlineServices.UnityPlugin.*`. If you're updating a project that uses an earlier version, follow the [upgrade guide](./Documentation~/upgrade_guides/migrating_to_7.0.0.md).
 
 # Getting Started
 

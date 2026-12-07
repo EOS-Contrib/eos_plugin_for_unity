@@ -13,7 +13,6 @@ The rename is find-and-replace; renaming files is optional.
 Because the package name changed, the Package Manager can't update the old package to 7.0.0: it treats
 the new one as a different package. Replace it instead.
 
-
 1. Open **Window > Package Manager**, select the old package (**Epic Online Services Plugin for Unity**)
    and select **Remove**. The Unity console now shows compile errors, and they stay after you add the
    7.0.0 package. That's expected: Step 2 fixes them.
@@ -29,6 +28,14 @@ the new one as a different package. Replace it instead.
 > about duplicate GUIDs. For a package added from disk, Unity also changes the `.meta` files in the 7.0.0
 > package folder, which breaks references. If that happened, close Unity, delete the folder's contents
 > and extract the 7.0.0 package into it again.
+
+> [!IMPORTANT]
+> If you added the 7.0.0 package from a tarball or from disk and its path contains `com.playeveryware.eos`,
+> Step 2 also changes that path in `Packages/manifest.json`. Either rename the folder to match the new path,
+> or change the path in the manifest back.
+>
+> If you added the package from disk and its folder is inside your project, we recommend excluding that
+> folder from the Step 2 search, so the files of the 7.0.0 package itself stay unchanged.
 
 ## Step 2: Replace these strings (required)
 
