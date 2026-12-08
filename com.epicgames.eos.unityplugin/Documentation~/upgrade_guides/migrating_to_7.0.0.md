@@ -37,6 +37,10 @@ the new one as a different package. Replace it instead.
 > If you added the package from disk and its folder is inside your project, we recommend excluding that
 > folder from the Step 2 search, so the files of the 7.0.0 package itself stay unchanged.
 
+> [!NOTE]
+> If you installed the plugin from a scoped registry, remember to remove the old `com.playeveryware.eos`
+> scope. Otherwise Step 2 renames it, and the new scope is listed twice.
+
 ## Step 2: Replace these strings (required)
 
 Search all text files under `Assets/`, `Packages/` and `ProjectSettings/` (`.cs`, `.asmdef`,
