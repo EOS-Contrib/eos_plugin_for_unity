@@ -73,7 +73,7 @@ these:
 2. Check that:
    - the Unity console shows no compile errors
    - a case-insensitive search for `playeveryware` only finds cosmetic leftovers, such as sample readme titles
-     and asmdef file names (see Optional below), and the files of a package folder you excluded in Step 1
+     and asmdef file names (see Optional below), and the files of a package folder you excluded from the Step 2 search (see Step 1)
    - `Packages/manifest.json` lists `com.epicgames.eos.unityplugin` and not `com.playeveryware.eos`
 3. Test your application to confirm it works as expected.
 
