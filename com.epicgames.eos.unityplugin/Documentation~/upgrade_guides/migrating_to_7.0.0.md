@@ -67,6 +67,18 @@ these:
 > If your own code also uses other short forms, such as `EpicOnlineServices.Config`, the compiler
 > reports them in Step 3. Change them to the full name, for example `Epic.OnlineServices.UnityPlugin.Config`.
 
+> [!TIP]
+> Instead of doing all of Step 2 by hand (including the samples), you can run the
+> [migration script](https://github.com/EOS-Contrib/eos_plugin_for_unity/blob/release-7.0.0/tools/scripts/migrate_project_to_new_package_name.py)
+> (Python 3.8 or later) after Step 1, with Unity closed:
+>
+> ```
+> python migrate_project_to_new_package_name.py --project-path <your project>
+> ```
+>
+> Add `--dry-run` to only preview the changes. Without it, the script shows the changes, asks you to confirm,
+> and backs up every file before changing it. Then continue with Step 3.
+
 ## Step 3: Open Unity and check
 
 1. Open the project and let Unity resolve the packages.
@@ -78,6 +90,8 @@ these:
 3. Test your application to confirm it works as expected.
 
 ## Optional (no functional impact)
+
+If you ran the migration script, it has already done this.
 
 | What | Old | New |
 |---|---|---|
