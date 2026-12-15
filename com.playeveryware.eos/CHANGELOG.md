@@ -2,6 +2,17 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.3.2] - 2026-12-15
+
+### Changed
+- Change: New EOS SDK version 1.20.1.3-CL61511980
+
+### Notice
+Upcoming EOS Unity Plugin v7.0.0 will introduce a breaking change:
+- Version will bump from 6.*.* to 7.*.*.  This aims to unify the versioning schema of the platform packages and the public package.
+- The package's name will change from `com.playeveryware.eos` to `com.epicgames.eos.unityplugin`.
+- The namespaces of the source code in the package will be renamed, which may result in a compilation error.
+
 ## [6.3.1] - 2026-12-01
 
 ### Changed
