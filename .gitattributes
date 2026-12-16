@@ -29,6 +29,9 @@ etc\PlatformSpecificAssets\EOS\Mac\eac_launcher.app\Contents\_CodeSignature\Code
 *.jpg   binary
 *.png   binary
 *.so    binary
+*.pdb   binary
+*.debug binary
+*.debuginfo binary
 *.ttf   binary
 
 # File types to store via git-lfs
@@ -41,6 +44,9 @@ etc\PlatformSpecificAssets\EOS\Mac\eac_launcher.app\Contents\_CodeSignature\Code
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.png filter=lfs diff=lfs merge=lfs -text
 *.so filter=lfs diff=lfs merge=lfs -text
+*.pdb filter=lfs diff=lfs merge=lfs -text
+*.debug filter=lfs diff=lfs merge=lfs -text
+*.debuginfo filter=lfs diff=lfs merge=lfs -text
 *.ttf filter=lfs diff=lfs merge=lfs -text
 
 # Files without extensions to add to git-lfs
